@@ -1,0 +1,136 @@
+table fact_demand_forecast
+	lineageTag: 21a8efac-dc06-5ce6-ae80-040eca8fbd7c
+
+	measure 'Actual Demand' = SUM ( fact_demand_forecast[actual_demand] )
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: ecff9536-2e00-54d3-a955-a5a2aa663e04
+
+	measure 'Forecast Demand' = SUM ( fact_demand_forecast[forecast] )
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: 2475c2b2-803c-52e5-a845-dc4cfa942f3a
+
+	measure 'Forecast Lower 80' = SUM ( fact_demand_forecast[lower_80] )
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: 898134ed-028c-54e0-bbc2-f03d48af7fc6
+
+	measure 'Forecast Upper 80' = SUM ( fact_demand_forecast[upper_80] )
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: e5283fb3-137b-5d69-99fc-7c821619829c
+
+	measure 'Backtest Forecast' = SUM ( fact_demand_forecast[backtest_forecast] )
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: 4ed65ca8-9ad5-56a4-9233-4b74ece4b976
+
+	measure 'Backtest WAPE %' = VAR t = FILTER ( fact_demand_forecast, NOT ISBLANK ( fact_demand_forecast[backtest_forecast] ) ) RETURN DIVIDE ( SUMX ( t, ABS ( fact_demand_forecast[actual_demand] - fact_demand_forecast[backtest_forecast] ) ), SUMX ( t, fact_demand_forecast[actual_demand] ) )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Forecast
+		lineageTag: 38d5b2b1-43b7-5707-b11c-416bebd45b26
+
+	column year_month
+		dataType: string
+		lineageTag: f222f6ad-9e14-5424-82dc-6fdcd90fcce5
+		summarizeBy: none
+		sourceColumn: year_month
+
+		annotation SummarizationSetBy = Automatic
+
+	column category
+		dataType: string
+		lineageTag: f224617b-1bcb-5b8d-af74-2809e0353f12
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	column actual_demand
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 8e69acee-bbf0-535f-865d-685704064e02
+		summarizeBy: sum
+		sourceColumn: actual_demand
+
+		annotation SummarizationSetBy = Automatic
+
+	column fitted
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 99988efd-c442-55aa-a310-05c9fb0c71e7
+		summarizeBy: sum
+		sourceColumn: fitted
+
+		annotation SummarizationSetBy = Automatic
+
+	column backtest_forecast
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b6a51e03-4c14-5bb5-92b4-abcc1ef00a9d
+		summarizeBy: sum
+		sourceColumn: backtest_forecast
+
+		annotation SummarizationSetBy = Automatic
+
+	column forecast
+		dataType: double
+		formatString: #,0.00
+		lineageTag: e9d5d7e2-7883-53c9-8955-9aa66c09555b
+		summarizeBy: sum
+		sourceColumn: forecast
+
+		annotation SummarizationSetBy = Automatic
+
+	column lower_80
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2d40bdb7-31d9-5c20-9aee-05fcfabc9c40
+		summarizeBy: sum
+		sourceColumn: lower_80
+
+		annotation SummarizationSetBy = Automatic
+
+	column upper_80
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d356edb5-1dc5-5768-aab8-f20650054122
+		summarizeBy: sum
+		sourceColumn: upper_80
+
+		annotation SummarizationSetBy = Automatic
+
+	column type
+		dataType: string
+		lineageTag: 4e58e222-8937-5061-b890-50342965ed54
+		summarizeBy: none
+		sourceColumn: type
+
+		annotation SummarizationSetBy = Automatic
+
+	column month_start
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: feb47c35-b8cb-540a-a859-2b5006b9ce62
+		summarizeBy: none
+		sourceColumn: month_start
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition fact_demand_forecast = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_demand_forecast.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"year_month", type text}, {"category", type text}, {"actual_demand", type number}, {"fitted", type number}, {"backtest_forecast", type number}, {"forecast", type number}, {"lower_80", type number}, {"upper_80", type number}, {"type", type text}, {"month_start", type date}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table

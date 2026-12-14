@@ -1,0 +1,49 @@
+product_id,sku,product_name,category,supplier_id,unit_price,unit_cost,launch_date
+1,SKU-0001,Wireless Earbuds,Electronics,1,197.99,150.19,2023-01-01
+2,SKU-0002,Bluetooth Speaker,Electronics,1,179.99,145.22,2023-01-01
+3,SKU-0003,Smart Watch,Electronics,1,194.99,138.43,2023-01-01
+4,SKU-0004,USB-C Charger,Electronics,1,122.99,94.47,2023-01-01
+5,SKU-0005,Laptop Stand,Electronics,1,167.99,118.4,2023-01-01
+6,SKU-0006,Webcam HD,Electronics,1,71.99,53.44,2023-01-01
+7,SKU-0007,Power Bank,Electronics,1,209.99,153.62,2023-01-01
+8,SKU-0008,Gaming Mouse,Electronics,1,100.99,69.09,2023-01-01
+9,SKU-0009,Denim Jeans,Apparel,2,110.99,62.27,2023-01-01
+10,SKU-0010,Cotton T-Shirt,Apparel,2,17.99,10.24,2023-01-01
+11,SKU-0011,Hooded Sweatshirt,Apparel,2,106.99,43.49,2023-01-01
+12,SKU-0012,Running Shoes,Apparel,2,59.99,30.36,2023-01-01
+13,SKU-0013,Winter Jacket,Apparel,2,28.99,14.64,2023-01-01
+14,SKU-0014,Wool Socks,Apparel,2,97.99,50.23,2023-01-01
+15,SKU-0015,Chino Pants,Apparel,2,117.99,51.8,2023-01-01
+16,SKU-0016,Rain Coat,Apparel,2,48.99,22.71,2023-01-01
+17,SKU-0017,Nonstick Pan,Home & Kitchen,3,38.99,27.24,2023-01-01
+18,SKU-0018,Coffee Maker,Home & Kitchen,3,108.99,62.46,2023-01-01
+19,SKU-0019,Bath Towel Set,Home & Kitchen,3,77.99,46.61,2023-01-01
+20,SKU-0020,Scented Candle,Home & Kitchen,3,26.99,15.65,2023-01-01
+21,SKU-0021,Storage Bins,Home & Kitchen,3,93.99,52.85,2023-01-01
+22,SKU-0022,Chef Knife,Home & Kitchen,3,92.99,55.73,2023-01-01
+23,SKU-0023,Throw Blanket,Home & Kitchen,3,13.99,8.69,2023-01-01
+24,SKU-0024,Air Fryer,Home & Kitchen,3,70.99,38.79,2023-01-01
+25,SKU-0025,Organic Coffee Beans,Grocery,4,3.99,3.06,2023-01-01
+26,SKU-0026,Granola Bars,Grocery,4,12.99,9.52,2023-01-01
+27,SKU-0027,Olive Oil,Grocery,4,12.99,9.76,2023-01-01
+28,SKU-0028,Pasta Pack,Grocery,4,5.99,4.78,2023-01-01
+29,SKU-0029,Sparkling Water 12pk,Grocery,4,13.99,10.42,2023-01-01
+30,SKU-0030,Dark Chocolate,Grocery,4,10.99,8.59,2023-01-01
+31,SKU-0031,Almond Butter,Grocery,4,9.99,7.54,2023-01-01
+32,SKU-0032,Green Tea,Grocery,4,12.99,9.83,2023-01-01
+33,SKU-0033,Camping Tent,Outdoor,5,34.99,19.42,2023-01-01
+34,SKU-0034,Hiking Backpack,Outdoor,5,162.99,105.2,2023-01-01
+35,SKU-0035,Insulated Bottle,Outdoor,5,180.99,106.21,2023-01-01
+36,SKU-0036,Folding Chair,Outdoor,5,68.99,46.05,2023-01-01
+37,SKU-0037,Sunscreen SPF50,Outdoor,5,108.99,71.25,2023-01-01
+38,SKU-0038,Cooler Box,Outdoor,5,136.99,90.01,2023-01-01
+39,SKU-0039,Garden Hose,Outdoor,5,175.99,103.21,2023-01-01
+40,SKU-0040,BBQ Grill Tools,Outdoor,5,146.99,88.79,2023-01-01
+41,SKU-0041,Building Blocks Set,Toys,6,16.99,9.54,2023-01-01
+42,SKU-0042,Plush Bear,Toys,6,49.99,28.69,2023-01-01
+43,SKU-0043,RC Car,Toys,6,18.99,10.21,2023-01-01
+44,SKU-0044,Board Game,Toys,6,83.99,45.24,2023-01-01
+45,SKU-0045,Puzzle 1000pc,Toys,6,56.99,35.15,2023-01-01
+46,SKU-0046,Art & Craft Kit,Toys,6,48.99,25.01,2023-01-01
+47,SKU-0047,Action Figure,Toys,6,48.99,27.01,2023-01-01
+48,SKU-0048,Science Kit,Toys,6,55.99,31.0,2023-01-01

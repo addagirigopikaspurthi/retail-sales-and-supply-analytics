@@ -1,0 +1,124 @@
+table fact_purchase_orders
+	lineageTag: d27d50a6-b6aa-5c38-acaf-afe263ad9079
+
+	measure 'PO Count' = COUNTROWS ( fact_purchase_orders )
+		formatString: #,0
+		displayFolder: Supply
+		lineageTag: f0bc15a3-db62-5328-bbde-5681d8650691
+
+	measure 'PO Spend' = SUM ( fact_purchase_orders[order_cost] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Supply
+		lineageTag: 29959484-e78b-51d2-a9dc-a921a2884b70
+
+	measure 'On-Time Delivery %' = DIVIDE ( CALCULATE ( [PO Count], FILTER ( fact_purchase_orders, NOT ISBLANK ( fact_purchase_orders[received_date] ) && fact_purchase_orders[received_date] <= fact_purchase_orders[promised_date] ) ), CALCULATE ( [PO Count], NOT ISBLANK ( fact_purchase_orders[received_date] ) ) )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Supply
+		lineageTag: 39b6addf-4fe9-5129-9550-66af52a835b9
+
+	measure 'Avg Lead Time Days' = AVERAGEX ( FILTER ( fact_purchase_orders, NOT ISBLANK ( fact_purchase_orders[received_date] ) ), DATEDIFF ( fact_purchase_orders[order_date], fact_purchase_orders[received_date], DAY ) )
+		formatString: #,0.0
+		displayFolder: Supply
+		lineageTag: 52c7a135-def2-5432-a946-88eb8b161428
+
+	column po_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 9bc76522-5f9b-5577-9562-04a16d8b58a3
+		summarizeBy: none
+		sourceColumn: po_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 736f028d-ec1e-5b00-b7fb-b97d795af8e5
+		summarizeBy: none
+		sourceColumn: order_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column promised_date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: df4d4329-813b-5077-a868-bd8958a2b42b
+		summarizeBy: none
+		sourceColumn: promised_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column received_date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: abace707-62cc-5dc7-b746-18538afc6f27
+		summarizeBy: none
+		sourceColumn: received_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column store_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 0dda3dbf-5237-5862-8c38-fee0b90f48d4
+		summarizeBy: none
+		sourceColumn: store_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column product_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 91945536-b0c2-5966-97d1-76da75e6b392
+		summarizeBy: none
+		sourceColumn: product_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column supplier_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 34b3ab6f-3785-5b96-9293-bacfa1a27454
+		summarizeBy: none
+		sourceColumn: supplier_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_qty
+		dataType: int64
+		formatString: #,0
+		lineageTag: 1da2e6d4-b134-58ee-8681-862a6bb8d1a0
+		summarizeBy: sum
+		sourceColumn: order_qty
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_cost
+		dataType: double
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 7107b5c5-ff40-53f8-bf21-a64f809315bc
+		summarizeBy: sum
+		sourceColumn: order_cost
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_purchase_orders = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_purchase_orders.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"po_id", Int64.Type}, {"order_date", type date}, {"promised_date", type date}, {"received_date", type date}, {"store_id", Int64.Type}, {"product_id", Int64.Type}, {"supplier_id", Int64.Type}, {"order_qty", Int64.Type}, {"order_cost", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table

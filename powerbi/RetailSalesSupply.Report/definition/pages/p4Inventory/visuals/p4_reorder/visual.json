@@ -1,0 +1,190 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "p4_reorder",
+  "position": {
+    "x": 10,
+    "y": 450,
+    "z": 10000,
+    "height": 260,
+    "width": 1260,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "reorder_plan"
+                    }
+                  },
+                  "Property": "status"
+                }
+              },
+              "queryRef": "reorder_plan.status",
+              "nativeQueryRef": "status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "reorder_plan"
+                    }
+                  },
+                  "Property": "store_name"
+                }
+              },
+              "queryRef": "reorder_plan.store_name",
+              "nativeQueryRef": "store_name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "reorder_plan"
+                    }
+                  },
+                  "Property": "sku"
+                }
+              },
+              "queryRef": "reorder_plan.sku",
+              "nativeQueryRef": "sku"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "reorder_plan"
+                    }
+                  },
+                  "Property": "product_name"
+                }
+              },
+              "queryRef": "reorder_plan.product_name",
+              "nativeQueryRef": "product_name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "reorder_plan"
+                    }
+                  },
+                  "Property": "on_hand_units"
+                }
+              },
+              "queryRef": "reorder_plan.on_hand_units",
+              "nativeQueryRef": "on_hand_units"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "reorder_plan"
+                    }
+                  },
+                  "Property": "on_order_units"
+                }
+              },
+              "queryRef": "reorder_plan.on_order_units",
+              "nativeQueryRef": "on_order_units"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "reorder_plan"
+                    }
+                  },
+                  "Property": "recommended_reorder_point"
+                }
+              },
+              "queryRef": "reorder_plan.recommended_reorder_point",
+              "nativeQueryRef": "recommended_reorder_point"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "reorder_plan"
+                    }
+                  },
+                  "Property": "suggested_order_qty"
+                }
+              },
+              "queryRef": "reorder_plan.suggested_order_qty",
+              "nativeQueryRef": "suggested_order_qty"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "reorder_plan"
+                    }
+                  },
+                  "Property": "suggested_order_cost"
+                }
+              },
+              "queryRef": "reorder_plan.suggested_order_cost",
+              "nativeQueryRef": "suggested_order_cost"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "reorder_plan"
+                  }
+                },
+                "Property": "suggested_order_qty"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Reorder plan for January 2026'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

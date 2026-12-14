@@ -1,0 +1,67 @@
+table dim_store
+	lineageTag: dbd78d4b-acaf-5863-bc5a-b6bde839f309
+
+	column store_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 8b863418-6156-5252-a5b6-aa32b9de9fe2
+		summarizeBy: none
+		sourceColumn: store_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column store_name
+		dataType: string
+		lineageTag: 596515e0-b5c7-535c-961b-a13f87e217d7
+		summarizeBy: none
+		sourceColumn: store_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: 73bce295-9cff-5ba1-b24e-e830d7d110a9
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column city
+		dataType: string
+		lineageTag: 428982b0-1d29-50eb-acd5-b43de5bd4613
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	column store_format
+		dataType: string
+		lineageTag: 93253b38-8797-5974-8e25-4c96260b5c1e
+		summarizeBy: none
+		sourceColumn: store_format
+
+		annotation SummarizationSetBy = Automatic
+
+	column size_factor
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3da86169-9579-51dc-b21f-d87a3fa55446
+		summarizeBy: none
+		sourceColumn: size_factor
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_store = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_store.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"store_id", Int64.Type}, {"store_name", type text}, {"region", type text}, {"city", type text}, {"store_format", type text}, {"size_factor", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table

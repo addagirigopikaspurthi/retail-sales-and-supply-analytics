@@ -1,0 +1,9 @@
+store_id,store_name,region,city,store_format,size_factor
+1,Downtown Flagship,North,Chicago,Flagship,1.6
+2,Lakeside Mall,North,Milwaukee,Mall,1.15
+3,Riverside Plaza,East,Boston,Mall,1.25
+4,Harbor Point,East,Baltimore,Standard,0.9
+5,Sunbelt Center,South,Atlanta,Mall,1.2
+6,Gulf Coast Outlet,South,Houston,Outlet,0.85
+7,Pacific Heights,West,San Francisco,Flagship,1.45
+8,Desert Ridge,West,Phoenix,Standard,0.8

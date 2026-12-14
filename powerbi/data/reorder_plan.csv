@@ -1,0 +1,385 @@
+forecast_month,store_id,store_name,product_id,sku,product_name,category,supplier_name,lead_time_days,fc_month_units,fc_daily_units,daily_std,on_hand_units,on_order_units,current_reorder_point,recommended_reorder_point,safety_stock,order_up_to,suggested_order_qty,suggested_order_cost,days_of_cover,status
+2026-01,1,Downtown Flagship,1,SKU-0001,Wireless Earbuds,Electronics,Apex Electronics Supply,7,57.61,1.86,2.34,0,55,19,26.0,11.0,53.0,0,0.0,29.6,Stocked out - expedite
+2026-01,1,Downtown Flagship,3,SKU-0003,Smart Watch,Electronics,Apex Electronics Supply,7,50.75,1.64,2.45,0,53,18,26.0,12.0,49.0,0,0.0,32.4,Stocked out - expedite
+2026-01,1,Downtown Flagship,6,SKU-0006,Webcam HD,Electronics,Apex Electronics Supply,7,90.96,2.93,3.49,0,93,32,41.0,17.0,83.0,0,0.0,31.7,Stocked out - expedite
+2026-01,1,Downtown Flagship,8,SKU-0008,Gaming Mouse,Electronics,Apex Electronics Supply,7,74.7,2.41,3.32,0,83,26,36.0,16.0,70.0,0,0.0,34.4,Stocked out - expedite
+2026-01,1,Downtown Flagship,10,SKU-0010,Cotton T-Shirt,Apparel,Northwind Apparel Co.,10,155.53,5.02,4.96,0,160,68,84.0,28.0,155.0,0,0.0,31.9,Stocked out - expedite
+2026-01,1,Downtown Flagship,31,SKU-0031,Almond Butter,Grocery,FreshFarm Distributors,3,325.11,10.49,6.69,0,250,53,65.0,23.0,212.0,0,0.0,23.8,Stocked out - expedite
+2026-01,1,Downtown Flagship,34,SKU-0034,Hiking Backpack,Outdoor,TrailMark Outdoor,12,40.75,1.31,1.67,0,66,35,28.0,10.0,47.0,0,0.0,50.2,Stocked out - expedite
+2026-01,1,Downtown Flagship,37,SKU-0037,Sunscreen SPF50,Outdoor,TrailMark Outdoor,12,54.02,1.74,2.22,0,94,49,37.0,14.0,62.0,0,0.0,53.9,Stocked out - expedite
+2026-01,1,Downtown Flagship,43,SKU-0043,RC Car,Toys,PlayWorks Toys Ltd.,9,90.1,2.91,5.05,0,103,38,57.0,27.0,98.0,0,0.0,35.4,Stocked out - expedite
+2026-01,1,Downtown Flagship,46,SKU-0046,Art & Craft Kit,Toys,PlayWorks Toys Ltd.,9,96.81,3.12,5.21,0,108,41,60.0,28.0,104.0,0,0.0,34.6,Stocked out - expedite
+2026-01,1,Downtown Flagship,47,SKU-0047,Action Figure,Toys,PlayWorks Toys Ltd.,9,91.68,2.96,5.26,0,94,39,58.0,28.0,100.0,0,0.0,31.8,Stocked out - expedite
+2026-01,2,Lakeside Mall,3,SKU-0003,Smart Watch,Electronics,Apex Electronics Supply,7,35.7,1.15,1.6,0,33,12,18.0,8.0,35.0,0,0.0,28.7,Stocked out - expedite
+2026-01,2,Lakeside Mall,6,SKU-0006,Webcam HD,Electronics,Apex Electronics Supply,7,63.39,2.04,2.71,0,67,21,30.0,13.0,59.0,0,0.0,32.8,Stocked out - expedite
+2026-01,2,Lakeside Mall,7,SKU-0007,Power Bank,Electronics,Apex Electronics Supply,7,35.57,1.15,1.95,0,41,13,20.0,10.0,37.0,0,0.0,35.7,Stocked out - expedite
+2026-01,2,Lakeside Mall,10,SKU-0010,Cotton T-Shirt,Apparel,Northwind Apparel Co.,10,151.73,4.89,4.29,0,145,65,78.0,24.0,147.0,0,0.0,29.6,Stocked out - expedite
+2026-01,2,Lakeside Mall,13,SKU-0013,Winter Jacket,Apparel,Northwind Apparel Co.,10,83.74,2.7,2.64,0,73,34,45.0,15.0,83.0,0,0.0,27.0,Stocked out - expedite
+2026-01,2,Lakeside Mall,17,SKU-0017,Nonstick Pan,Home & Kitchen,HomeGoods Wholesale,6,88.14,2.84,2.52,0,73,23,32.0,12.0,72.0,0,0.0,25.7,Stocked out - expedite
+2026-01,2,Lakeside Mall,21,SKU-0021,Storage Bins,Home & Kitchen,HomeGoods Wholesale,6,70.65,2.28,2.01,0,58,18,25.0,9.0,57.0,0,0.0,25.4,Stocked out - expedite
+2026-01,2,Lakeside Mall,41,SKU-0041,Building Blocks Set,Toys,PlayWorks Toys Ltd.,9,74.77,2.41,4.28,0,82,31,48.0,23.0,82.0,0,0.0,34.0,Stocked out - expedite
+2026-01,2,Lakeside Mall,46,SKU-0046,Art & Craft Kit,Toys,PlayWorks Toys Ltd.,9,53.44,1.72,3.08,0,58,22,35.0,17.0,60.0,0,0.0,33.6,Stocked out - expedite
+2026-01,2,Lakeside Mall,47,SKU-0047,Action Figure,Toys,PlayWorks Toys Ltd.,9,44.1,1.42,2.51,0,47,19,29.0,14.0,49.0,0,0.0,33.0,Stocked out - expedite
+2026-01,2,Lakeside Mall,48,SKU-0048,Science Kit,Toys,PlayWorks Toys Ltd.,9,42.71,1.38,2.88,0,44,18,30.0,16.0,50.0,0,0.0,31.9,Stocked out - expedite
+2026-01,3,Riverside Plaza,3,SKU-0003,Smart Watch,Electronics,Apex Electronics Supply,7,31.32,1.01,1.56,0,33,12,17.0,8.0,32.0,0,0.0,32.7,Stocked out - expedite
+2026-01,3,Riverside Plaza,5,SKU-0005,Laptop Stand,Electronics,Apex Electronics Supply,7,76.8,2.48,2.86,0,78,26,34.0,14.0,69.0,0,0.0,31.5,Stocked out - expedite
+2026-01,3,Riverside Plaza,16,SKU-0016,Rain Coat,Apparel,Northwind Apparel Co.,10,120.03,3.87,3.75,0,114,53,64.0,21.0,119.0,0,0.0,29.4,Stocked out - expedite
+2026-01,3,Riverside Plaza,18,SKU-0018,Coffee Maker,Home & Kitchen,HomeGoods Wholesale,6,56.15,1.81,2.02,0,51,15,22.0,9.0,48.0,0,0.0,28.2,Stocked out - expedite
+2026-01,3,Riverside Plaza,41,SKU-0041,Building Blocks Set,Toys,PlayWorks Toys Ltd.,9,83.39,2.69,4.71,0,81,35,52.0,25.0,90.0,0,0.0,30.1,Stocked out - expedite
+2026-01,3,Riverside Plaza,42,SKU-0042,Plush Bear,Toys,PlayWorks Toys Ltd.,9,41.66,1.34,2.57,0,41,18,28.0,14.0,47.0,0,0.0,30.5,Stocked out - expedite
+2026-01,3,Riverside Plaza,43,SKU-0043,RC Car,Toys,PlayWorks Toys Ltd.,9,78.91,2.55,4.11,0,82,33,48.0,22.0,84.0,0,0.0,32.2,Stocked out - expedite
+2026-01,3,Riverside Plaza,44,SKU-0044,Board Game,Toys,PlayWorks Toys Ltd.,9,20.34,0.66,1.57,0,21,9,16.0,9.0,26.0,0,0.0,32.0,Stocked out - expedite
+2026-01,3,Riverside Plaza,45,SKU-0045,Puzzle 1000pc,Toys,PlayWorks Toys Ltd.,9,31.99,1.03,2.25,0,37,13,23.0,12.0,38.0,0,0.0,35.9,Stocked out - expedite
+2026-01,4,Harbor Point,6,SKU-0006,Webcam HD,Electronics,Apex Electronics Supply,7,35.76,1.15,1.56,0,37,12,18.0,8.0,35.0,0,0.0,32.1,Stocked out - expedite
+2026-01,4,Harbor Point,12,SKU-0012,Running Shoes,Apparel,Northwind Apparel Co.,10,86.54,2.79,2.24,0,78,36,44.0,13.0,84.0,0,0.0,27.9,Stocked out - expedite
+2026-01,4,Harbor Point,41,SKU-0041,Building Blocks Set,Toys,PlayWorks Toys Ltd.,9,49.62,1.6,2.4,0,47,20,30.0,13.0,53.0,0,0.0,29.4,Stocked out - expedite
+2026-01,4,Harbor Point,42,SKU-0042,Plush Bear,Toys,PlayWorks Toys Ltd.,9,32.38,1.04,2.28,0,37,16,23.0,12.0,38.0,0,0.0,35.4,Stocked out - expedite
+2026-01,4,Harbor Point,45,SKU-0045,Puzzle 1000pc,Toys,PlayWorks Toys Ltd.,9,24.35,0.79,1.9,0,25,10,18.0,10.0,29.0,0,0.0,31.8,Stocked out - expedite
+2026-01,5,Sunbelt Center,1,SKU-0001,Wireless Earbuds,Electronics,Apex Electronics Supply,7,42.24,1.36,1.95,0,42,15,21.0,10.0,41.0,0,0.0,30.8,Stocked out - expedite
+2026-01,5,Sunbelt Center,5,SKU-0005,Laptop Stand,Electronics,Apex Electronics Supply,7,38.75,1.25,1.77,0,36,13,19.0,9.0,37.0,0,0.0,28.8,Stocked out - expedite
+2026-01,5,Sunbelt Center,9,SKU-0009,Denim Jeans,Apparel,Northwind Apparel Co.,10,88.94,2.87,2.44,0,78,37,46.0,14.0,87.0,0,0.0,27.2,Stocked out - expedite
+2026-01,5,Sunbelt Center,20,SKU-0020,Scented Candle,Home & Kitchen,HomeGoods Wholesale,6,127.84,4.12,3.77,0,103,31,46.0,17.0,104.0,0,0.0,25.0,Stocked out - expedite
+2026-01,5,Sunbelt Center,23,SKU-0023,Throw Blanket,Home & Kitchen,HomeGoods Wholesale,6,109.53,3.53,3.55,0,92,28,41.0,16.0,91.0,0,0.0,26.0,Stocked out - expedite
+2026-01,5,Sunbelt Center,42,SKU-0042,Plush Bear,Toys,PlayWorks Toys Ltd.,9,37.38,1.21,2.6,0,39,17,27.0,14.0,44.0,0,0.0,32.3,Stocked out - expedite
+2026-01,5,Sunbelt Center,44,SKU-0044,Board Game,Toys,PlayWorks Toys Ltd.,9,17.24,0.56,1.25,0,20,7,13.0,7.0,21.0,0,0.0,36.0,Stocked out - expedite
+2026-01,5,Sunbelt Center,45,SKU-0045,Puzzle 1000pc,Toys,PlayWorks Toys Ltd.,9,37.19,1.2,2.06,0,36,15,23.0,11.0,40.0,0,0.0,30.0,Stocked out - expedite
+2026-01,5,Sunbelt Center,46,SKU-0046,Art & Craft Kit,Toys,PlayWorks Toys Ltd.,9,69.24,2.23,3.94,0,76,29,44.0,21.0,76.0,0,0.0,34.0,Stocked out - expedite
+2026-01,5,Sunbelt Center,48,SKU-0048,Science Kit,Toys,PlayWorks Toys Ltd.,9,41.0,1.32,2.17,0,41,17,26.0,12.0,45.0,0,0.0,31.0,Stocked out - expedite
+2026-01,6,Gulf Coast Outlet,3,SKU-0003,Smart Watch,Electronics,Apex Electronics Supply,7,31.63,1.02,1.85,0,34,11,18.0,9.0,33.0,0,0.0,33.3,Stocked out - expedite
+2026-01,6,Gulf Coast Outlet,4,SKU-0004,USB-C Charger,Electronics,Apex Electronics Supply,7,54.56,1.76,2.27,0,50,18,26.0,11.0,51.0,0,0.0,28.4,Stocked out - expedite
+2026-01,6,Gulf Coast Outlet,6,SKU-0006,Webcam HD,Electronics,Apex Electronics Supply,7,38.62,1.25,1.74,0,37,14,19.0,9.0,37.0,0,0.0,29.7,Stocked out - expedite
+2026-01,6,Gulf Coast Outlet,8,SKU-0008,Gaming Mouse,Electronics,Apex Electronics Supply,7,48.85,1.58,1.81,0,49,16,22.0,9.0,45.0,0,0.0,31.1,Stocked out - expedite
+2026-01,6,Gulf Coast Outlet,9,SKU-0009,Denim Jeans,Apparel,Northwind Apparel Co.,10,44.44,1.43,1.8,0,43,19,26.0,10.0,47.0,0,0.0,30.0,Stocked out - expedite
+2026-01,6,Gulf Coast Outlet,16,SKU-0016,Rain Coat,Apparel,Northwind Apparel Co.,10,66.92,2.16,2.11,0,64,29,36.0,12.0,67.0,0,0.0,29.6,Stocked out - expedite
+2026-01,6,Gulf Coast Outlet,19,SKU-0019,Bath Towel Set,Home & Kitchen,HomeGoods Wholesale,6,60.56,1.95,1.92,0,52,16,23.0,9.0,51.0,0,0.0,26.6,Stocked out - expedite
+2026-01,6,Gulf Coast Outlet,44,SKU-0044,Board Game,Toys,PlayWorks Toys Ltd.,9,15.2,0.49,1.34,0,19,7,12.0,7.0,19.0,0,0.0,38.7,Stocked out - expedite
+2026-01,6,Gulf Coast Outlet,47,SKU-0047,Action Figure,Toys,PlayWorks Toys Ltd.,9,33.76,1.09,2.01,0,37,14,22.0,11.0,38.0,0,0.0,34.0,Stocked out - expedite
+2026-01,7,Pacific Heights,6,SKU-0006,Webcam HD,Electronics,Apex Electronics Supply,7,68.54,2.21,2.6,0,70,24,31.0,13.0,62.0,0,0.0,31.7,Stocked out - expedite
+2026-01,7,Pacific Heights,7,SKU-0007,Power Bank,Electronics,Apex Electronics Supply,7,41.54,1.34,2.08,0,39,14,21.0,10.0,40.0,0,0.0,29.1,Stocked out - expedite
+2026-01,7,Pacific Heights,24,SKU-0024,Air Fryer,Home & Kitchen,HomeGoods Wholesale,6,89.86,2.9,2.98,0,76,24,34.0,13.0,75.0,0,0.0,26.2,Stocked out - expedite
+2026-01,7,Pacific Heights,41,SKU-0041,Building Blocks Set,Toys,PlayWorks Toys Ltd.,9,85.16,2.75,4.83,0,85,36,54.0,26.0,93.0,0,0.0,30.9,Stocked out - expedite
+2026-01,7,Pacific Heights,46,SKU-0046,Art & Craft Kit,Toys,PlayWorks Toys Ltd.,9,61.01,1.97,3.31,0,56,24,38.0,18.0,66.0,0,0.0,28.5,Stocked out - expedite
+2026-01,7,Pacific Heights,47,SKU-0047,Action Figure,Toys,PlayWorks Toys Ltd.,9,64.43,2.08,3.29,0,64,27,39.0,18.0,69.0,0,0.0,30.8,Stocked out - expedite
+2026-01,8,Desert Ridge,2,SKU-0002,Bluetooth Speaker,Electronics,Apex Electronics Supply,7,29.28,0.94,1.66,0,36,11,16.0,8.0,30.0,0,0.0,38.1,Stocked out - expedite
+2026-01,8,Desert Ridge,6,SKU-0006,Webcam HD,Electronics,Apex Electronics Supply,7,43.26,1.4,2.26,0,42,15,23.0,11.0,43.0,0,0.0,30.1,Stocked out - expedite
+2026-01,8,Desert Ridge,7,SKU-0007,Power Bank,Electronics,Apex Electronics Supply,7,21.15,0.68,1.43,0,21,8,13.0,7.0,23.0,0,0.0,30.8,Stocked out - expedite
+2026-01,8,Desert Ridge,10,SKU-0010,Cotton T-Shirt,Apparel,Northwind Apparel Co.,10,95.48,3.08,3.12,0,87,40,52.0,18.0,96.0,0,0.0,28.2,Stocked out - expedite
+2026-01,8,Desert Ridge,23,SKU-0023,Throw Blanket,Home & Kitchen,HomeGoods Wholesale,6,73.79,2.38,2.29,0,59,19,27.0,10.0,61.0,0,0.0,24.8,Stocked out - expedite
+2026-01,8,Desert Ridge,24,SKU-0024,Air Fryer,Home & Kitchen,HomeGoods Wholesale,6,43.74,1.41,1.85,0,33,11,19.0,9.0,39.0,0,0.0,23.4,Stocked out - expedite
+2026-01,8,Desert Ridge,41,SKU-0041,Building Blocks Set,Toys,PlayWorks Toys Ltd.,9,42.32,1.37,2.84,0,44,18,29.0,15.0,49.0,0,0.0,32.2,Stocked out - expedite
+2026-01,8,Desert Ridge,42,SKU-0042,Plush Bear,Toys,PlayWorks Toys Ltd.,9,30.93,1.0,1.91,0,35,13,20.0,10.0,34.0,0,0.0,35.1,Stocked out - expedite
+2026-01,8,Desert Ridge,47,SKU-0047,Action Figure,Toys,PlayWorks Toys Ltd.,9,44.36,1.43,2.85,0,43,19,30.0,15.0,51.0,0,0.0,30.1,Stocked out - expedite
+2026-01,7,Pacific Heights,3,SKU-0003,Smart Watch,Electronics,Apex Electronics Supply,7,59.58,1.92,2.74,26,0,20,29.0,13.0,56.0,30,4152.9,13.5,Reorder now
+2026-01,7,Pacific Heights,4,SKU-0004,USB-C Charger,Electronics,Apex Electronics Supply,7,78.13,2.52,3.22,32,0,25,37.0,16.0,73.0,41,3873.27,12.7,Reorder now
+2026-01,5,Sunbelt Center,3,SKU-0003,Smart Watch,Electronics,Apex Electronics Supply,7,51.01,1.65,2.15,24,0,18,25.0,11.0,49.0,25,3460.75,14.6,Reorder now
+2026-01,2,Lakeside Mall,4,SKU-0004,USB-C Charger,Electronics,Apex Electronics Supply,7,56.34,1.82,2.6,20,0,19,28.0,13.0,54.0,34,3211.98,11.0,Reorder now
+2026-01,5,Sunbelt Center,7,SKU-0007,Power Bank,Electronics,Apex Electronics Supply,7,39.83,1.28,2.11,20,0,13,21.0,10.0,39.0,19,2918.78,15.6,Reorder now
+2026-01,7,Pacific Heights,12,SKU-0012,Running Shoes,Apparel,Northwind Apparel Co.,10,159.87,5.16,5.15,69,0,66,86.0,29.0,159.0,90,2732.4,13.4,Reorder now
+2026-01,5,Sunbelt Center,18,SKU-0018,Coffee Maker,Home & Kitchen,HomeGoods Wholesale,6,66.54,2.15,2.33,22,0,18,27.0,11.0,58.0,36,2248.56,10.2,Reorder now
+2026-01,4,Harbor Point,3,SKU-0003,Smart Watch,Electronics,Apex Electronics Supply,7,29.54,0.95,1.45,13,0,11,15.0,7.0,29.0,16,2214.88,13.6,Reorder now
+2026-01,7,Pacific Heights,19,SKU-0019,Bath Towel Set,Home & Kitchen,HomeGoods Wholesale,6,93.23,3.01,2.67,32,0,24,34.0,12.0,77.0,45,2097.45,10.6,Reorder now
+2026-01,7,Pacific Heights,14,SKU-0014,Wool Socks,Apparel,Northwind Apparel Co.,10,71.46,2.31,2.8,35,0,31,42.0,16.0,75.0,40,2009.2,15.2,Reorder now
+2026-01,8,Desert Ridge,22,SKU-0022,Chef Knife,Home & Kitchen,HomeGoods Wholesale,6,62.73,2.02,1.96,17,0,16,24.0,9.0,53.0,36,2006.28,8.4,Reorder now
+2026-01,2,Lakeside Mall,14,SKU-0014,Wool Socks,Apparel,Northwind Apparel Co.,10,73.2,2.36,2.3,34,0,31,39.0,13.0,73.0,39,1958.97,14.4,Reorder now
+2026-01,2,Lakeside Mall,19,SKU-0019,Bath Towel Set,Home & Kitchen,HomeGoods Wholesale,6,88.59,2.86,2.71,32,0,22,33.0,12.0,74.0,42,1957.62,11.2,Reorder now
+2026-01,3,Riverside Plaza,21,SKU-0021,Storage Bins,Home & Kitchen,HomeGoods Wholesale,6,70.13,2.26,1.85,21,0,19,25.0,9.0,57.0,36,1902.6,9.3,Reorder now
+2026-01,2,Lakeside Mall,12,SKU-0012,Running Shoes,Apparel,Northwind Apparel Co.,10,111.89,3.61,2.81,50,0,48,56.0,16.0,107.0,57,1730.52,13.9,Reorder now
+2026-01,4,Harbor Point,9,SKU-0009,Denim Jeans,Apparel,Northwind Apparel Co.,10,53.04,1.71,2.09,30,0,23,31.0,12.0,55.0,25,1556.75,17.5,Reorder now
+2026-01,3,Riverside Plaza,15,SKU-0015,Chino Pants,Apparel,Northwind Apparel Co.,10,60.45,1.95,2.16,34,0,26,34.0,12.0,62.0,28,1450.4,17.4,Reorder now
+2026-01,6,Gulf Coast Outlet,21,SKU-0021,Storage Bins,Home & Kitchen,HomeGoods Wholesale,6,56.52,1.82,1.93,22,0,15,22.0,9.0,48.0,26,1374.1,12.1,Reorder now
+2026-01,6,Gulf Coast Outlet,12,SKU-0012,Running Shoes,Apparel,Northwind Apparel Co.,10,75.8,2.45,2.39,38,0,33,41.0,14.0,76.0,38,1153.68,15.5,Reorder now
+2026-01,8,Desert Ridge,11,SKU-0011,Hooded Sweatshirt,Apparel,Northwind Apparel Co.,10,50.31,1.62,1.84,29,0,21,29.0,11.0,52.0,23,1000.27,17.9,Reorder now
+2026-01,3,Riverside Plaza,47,SKU-0047,Action Figure,Toys,PlayWorks Toys Ltd.,9,57.92,1.87,3.44,29,0,25,37.0,18.0,64.0,35,945.35,15.5,Reorder now
+2026-01,1,Downtown Flagship,45,SKU-0045,Puzzle 1000pc,Toys,PlayWorks Toys Ltd.,9,39.29,1.27,2.21,18,0,16,25.0,12.0,43.0,25,878.75,14.2,Reorder now
+2026-01,7,Pacific Heights,10,SKU-0010,Cotton T-Shirt,Apparel,Northwind Apparel Co.,10,158.53,5.11,4.49,71,0,69,82.0,25.0,154.0,83,849.92,13.9,Reorder now
+2026-01,2,Lakeside Mall,20,SKU-0020,Scented Candle,Home & Kitchen,HomeGoods Wholesale,6,92.48,2.98,2.6,26,0,24,33.0,12.0,75.0,49,766.85,8.7,Reorder now
+2026-01,3,Riverside Plaza,46,SKU-0046,Art & Craft Kit,Toys,PlayWorks Toys Ltd.,9,56.53,1.82,3.19,34,0,23,36.0,17.0,62.0,28,700.28,18.6,Reorder now
+2026-01,6,Gulf Coast Outlet,48,SKU-0048,Science Kit,Toys,PlayWorks Toys Ltd.,9,34.95,1.13,2.31,21,0,16,25.0,13.0,41.0,20,620.0,18.6,Reorder now
+2026-01,7,Pacific Heights,44,SKU-0044,Board Game,Toys,PlayWorks Toys Ltd.,9,20.86,0.67,1.62,14,0,9,16.0,9.0,26.0,12,542.88,20.8,Reorder now
+2026-01,6,Gulf Coast Outlet,20,SKU-0020,Scented Candle,Home & Kitchen,HomeGoods Wholesale,6,71.1,2.29,2.39,27,0,20,28.0,11.0,61.0,34,532.1,11.8,Reorder now
+2026-01,6,Gulf Coast Outlet,46,SKU-0046,Art & Craft Kit,Toys,PlayWorks Toys Ltd.,9,41.73,1.35,2.47,25,0,18,27.0,13.0,46.0,21,525.21,18.6,Reorder now
+2026-01,2,Lakeside Mall,44,SKU-0044,Board Game,Toys,PlayWorks Toys Ltd.,9,15.01,0.48,1.3,8,0,7,12.0,7.0,19.0,11,497.64,16.5,Reorder now
+2026-01,8,Desert Ridge,46,SKU-0046,Art & Craft Kit,Toys,PlayWorks Toys Ltd.,9,35.87,1.16,2.27,22,0,15,24.0,12.0,41.0,19,475.19,19.0,Reorder now
+2026-01,1,Downtown Flagship,41,SKU-0041,Building Blocks Set,Toys,PlayWorks Toys Ltd.,9,106.42,3.43,5.54,64,0,44,64.0,29.0,113.0,49,467.46,18.6,Reorder now
+2026-01,4,Harbor Point,48,SKU-0048,Science Kit,Toys,PlayWorks Toys Ltd.,9,28.37,0.92,2.08,20,0,13,21.0,11.0,34.0,14,434.0,21.9,Reorder now
+2026-01,4,Harbor Point,46,SKU-0046,Art & Craft Kit,Toys,PlayWorks Toys Ltd.,9,35.34,1.14,1.93,23,0,16,23.0,11.0,39.0,16,400.16,20.2,Reorder now
+2026-01,2,Lakeside Mall,43,SKU-0043,RC Car,Toys,PlayWorks Toys Ltd.,9,57.59,1.86,2.99,34,0,24,35.0,16.0,62.0,28,285.88,18.3,Reorder now
+2026-01,6,Gulf Coast Outlet,41,SKU-0041,Building Blocks Set,Toys,PlayWorks Toys Ltd.,9,46.6,1.5,2.63,29,0,19,30.0,14.0,52.0,23,219.42,19.3,Reorder now
+2026-01,2,Lakeside Mall,33,SKU-0033,Camping Tent,Outdoor,TrailMark Outdoor,12,46.28,1.49,1.83,34,76,40,31.0,11.0,52.0,0,0.0,73.7,Overstock
+2026-01,2,Lakeside Mall,34,SKU-0034,Hiking Backpack,Outdoor,TrailMark Outdoor,12,28.44,0.92,1.28,19,48,25,20.0,8.0,33.0,0,0.0,73.0,Overstock
+2026-01,2,Lakeside Mall,36,SKU-0036,Folding Chair,Outdoor,TrailMark Outdoor,12,46.58,1.5,1.74,25,83,42,31.0,11.0,53.0,0,0.0,71.9,Overstock
+2026-01,3,Riverside Plaza,33,SKU-0033,Camping Tent,Outdoor,TrailMark Outdoor,12,48.95,1.58,2.06,17,81,42,34.0,13.0,57.0,0,0.0,62.1,Overstock
+2026-01,3,Riverside Plaza,36,SKU-0036,Folding Chair,Outdoor,TrailMark Outdoor,12,41.21,1.33,1.68,14,71,37,29.0,11.0,48.0,0,0.0,63.9,Overstock
+2026-01,3,Riverside Plaza,37,SKU-0037,Sunscreen SPF50,Outdoor,TrailMark Outdoor,12,32.31,1.04,1.5,24,52,28,23.0,9.0,38.0,0,0.0,72.9,Overstock
+2026-01,4,Harbor Point,33,SKU-0033,Camping Tent,Outdoor,TrailMark Outdoor,12,40.34,1.3,1.82,21,68,35,28.0,11.0,47.0,0,0.0,68.4,Overstock
+2026-01,4,Harbor Point,36,SKU-0036,Folding Chair,Outdoor,TrailMark Outdoor,12,31.48,1.02,1.43,20,55,28,23.0,9.0,38.0,0,0.0,73.9,Overstock
+2026-01,5,Sunbelt Center,38,SKU-0038,Cooler Box,Outdoor,TrailMark Outdoor,12,26.32,0.85,1.47,17,41,22,21.0,9.0,33.0,0,0.0,68.3,Overstock
+2026-01,6,Gulf Coast Outlet,33,SKU-0033,Camping Tent,Outdoor,TrailMark Outdoor,12,38.01,1.23,1.33,19,68,34,24.0,8.0,42.0,0,0.0,71.0,Overstock
+2026-01,6,Gulf Coast Outlet,35,SKU-0035,Insulated Bottle,Outdoor,TrailMark Outdoor,12,11.85,0.38,0.9,6,19,11,11.0,6.0,17.0,0,0.0,65.4,Overstock
+2026-01,7,Pacific Heights,37,SKU-0037,Sunscreen SPF50,Outdoor,TrailMark Outdoor,12,48.86,1.58,1.74,25,80,43,32.0,11.0,55.0,0,0.0,66.6,Overstock
+2026-01,7,Pacific Heights,38,SKU-0038,Cooler Box,Outdoor,TrailMark Outdoor,12,21.0,0.68,1.03,12,38,20,16.0,7.0,26.0,0,0.0,73.8,Overstock
+2026-01,8,Desert Ridge,33,SKU-0033,Camping Tent,Outdoor,TrailMark Outdoor,12,33.06,1.07,1.43,16,53,28,23.0,9.0,38.0,0,0.0,64.7,Overstock
+2026-01,1,Downtown Flagship,2,SKU-0002,Bluetooth Speaker,Electronics,Apex Electronics Supply,7,45.48,1.47,2.29,39,0,16,23.0,11.0,44.0,0,0.0,26.6,Healthy
+2026-01,1,Downtown Flagship,4,SKU-0004,USB-C Charger,Electronics,Apex Electronics Supply,7,84.16,2.71,3.51,58,0,30,39.0,17.0,78.0,0,0.0,21.4,Healthy
+2026-01,1,Downtown Flagship,5,SKU-0005,Laptop Stand,Electronics,Apex Electronics Supply,7,83.72,2.7,3.14,77,0,29,37.0,15.0,75.0,0,0.0,28.5,Healthy
+2026-01,1,Downtown Flagship,7,SKU-0007,Power Bank,Electronics,Apex Electronics Supply,7,50.75,1.64,1.98,4,47,17,24.0,10.0,47.0,0,0.0,31.2,Healthy
+2026-01,1,Downtown Flagship,9,SKU-0009,Denim Jeans,Apparel,Northwind Apparel Co.,10,72.13,2.33,2.23,63,0,30,39.0,13.0,72.0,0,0.0,27.1,Healthy
+2026-01,1,Downtown Flagship,11,SKU-0011,Hooded Sweatshirt,Apparel,Northwind Apparel Co.,10,76.66,2.47,2.74,54,0,35,43.0,15.0,78.0,0,0.0,21.8,Healthy
+2026-01,1,Downtown Flagship,12,SKU-0012,Running Shoes,Apparel,Northwind Apparel Co.,10,188.83,6.09,4.38,57,173,78,92.0,24.0,178.0,0,0.0,37.8,Healthy
+2026-01,1,Downtown Flagship,13,SKU-0013,Winter Jacket,Apparel,Northwind Apparel Co.,10,155.8,5.03,4.53,57,147,65,81.0,25.0,152.0,0,0.0,40.6,Healthy
+2026-01,1,Downtown Flagship,14,SKU-0014,Wool Socks,Apparel,Northwind Apparel Co.,10,115.23,3.72,3.81,105,0,50,62.0,21.0,115.0,0,0.0,28.2,Healthy
+2026-01,1,Downtown Flagship,15,SKU-0015,Chino Pants,Apparel,Northwind Apparel Co.,10,72.39,2.34,2.22,50,0,31,39.0,13.0,72.0,0,0.0,21.4,Healthy
+2026-01,1,Downtown Flagship,16,SKU-0016,Rain Coat,Apparel,Northwind Apparel Co.,10,119.03,3.84,3.0,65,0,51,60.0,17.0,114.0,0,0.0,16.9,Healthy
+2026-01,1,Downtown Flagship,17,SKU-0017,Nonstick Pan,Home & Kitchen,HomeGoods Wholesale,6,119.32,3.85,3.97,13,101,31,45.0,18.0,99.0,0,0.0,29.6,Healthy
+2026-01,1,Downtown Flagship,18,SKU-0018,Coffee Maker,Home & Kitchen,HomeGoods Wholesale,6,74.09,2.39,2.0,10,57,19,26.0,9.0,60.0,0,0.0,28.0,Healthy
+2026-01,1,Downtown Flagship,19,SKU-0019,Bath Towel Set,Home & Kitchen,HomeGoods Wholesale,6,142.35,4.59,3.92,11,119,37,51.0,18.0,116.0,0,0.0,28.3,Healthy
+2026-01,1,Downtown Flagship,20,SKU-0020,Scented Candle,Home & Kitchen,HomeGoods Wholesale,6,134.5,4.34,4.1,99,0,36,49.0,18.0,110.0,0,0.0,22.8,Healthy
+2026-01,1,Downtown Flagship,21,SKU-0021,Storage Bins,Home & Kitchen,HomeGoods Wholesale,6,116.4,3.75,3.43,18,89,28,42.0,15.0,95.0,0,0.0,28.5,Healthy
+2026-01,1,Downtown Flagship,22,SKU-0022,Chef Knife,Home & Kitchen,HomeGoods Wholesale,6,89.64,2.89,2.63,72,0,24,33.0,12.0,74.0,0,0.0,24.9,Healthy
+2026-01,1,Downtown Flagship,23,SKU-0023,Throw Blanket,Home & Kitchen,HomeGoods Wholesale,6,188.18,6.07,4.42,10,156,49,63.0,20.0,148.0,0,0.0,27.3,Healthy
+2026-01,1,Downtown Flagship,24,SKU-0024,Air Fryer,Home & Kitchen,HomeGoods Wholesale,6,101.6,3.28,2.93,67,0,27,36.0,13.0,82.0,0,0.0,20.4,Healthy
+2026-01,1,Downtown Flagship,25,SKU-0025,Organic Coffee Beans,Grocery,FreshFarm Distributors,3,523.57,16.89,9.39,312,0,82,99.0,31.0,336.0,0,0.0,18.5,Healthy
+2026-01,1,Downtown Flagship,26,SKU-0026,Granola Bars,Grocery,FreshFarm Distributors,3,345.03,11.13,6.32,157,0,55,66.0,21.0,222.0,0,0.0,14.1,Healthy
+2026-01,1,Downtown Flagship,27,SKU-0027,Olive Oil,Grocery,FreshFarm Distributors,3,319.96,10.32,6.24,230,0,51,63.0,21.0,208.0,0,0.0,22.3,Healthy
+2026-01,1,Downtown Flagship,28,SKU-0028,Pasta Pack,Grocery,FreshFarm Distributors,3,520.16,16.78,9.38,136,0,82,99.0,31.0,334.0,0,0.0,8.1,Healthy
+2026-01,1,Downtown Flagship,29,SKU-0029,Sparkling Water 12pk,Grocery,FreshFarm Distributors,3,295.19,9.52,5.51,36,232,48,58.0,19.0,192.0,0,0.0,28.1,Healthy
+2026-01,1,Downtown Flagship,30,SKU-0030,Dark Chocolate,Grocery,FreshFarm Distributors,3,317.69,10.25,5.7,184,0,52,60.0,19.0,204.0,0,0.0,18.0,Healthy
+2026-01,1,Downtown Flagship,32,SKU-0032,Green Tea,Grocery,FreshFarm Distributors,3,328.52,10.6,6.62,170,0,54,65.0,22.0,214.0,0,0.0,16.0,Healthy
+2026-01,1,Downtown Flagship,33,SKU-0033,Camping Tent,Outdoor,TrailMark Outdoor,12,79.47,2.56,2.6,93,0,69,50.0,16.0,86.0,0,0.0,36.3,Healthy
+2026-01,1,Downtown Flagship,35,SKU-0035,Insulated Bottle,Outdoor,TrailMark Outdoor,12,22.21,0.72,1.03,20,0,19,17.0,7.0,28.0,0,0.0,27.9,Healthy
+2026-01,1,Downtown Flagship,36,SKU-0036,Folding Chair,Outdoor,TrailMark Outdoor,12,53.56,1.73,2.06,72,0,46,36.0,13.0,61.0,0,0.0,41.7,Healthy
+2026-01,1,Downtown Flagship,38,SKU-0038,Cooler Box,Outdoor,TrailMark Outdoor,12,31.27,1.01,1.43,39,0,27,23.0,9.0,38.0,0,0.0,38.7,Healthy
+2026-01,1,Downtown Flagship,39,SKU-0039,Garden Hose,Outdoor,TrailMark Outdoor,12,27.61,0.89,1.56,38,0,25,22.0,10.0,35.0,0,0.0,42.7,Healthy
+2026-01,1,Downtown Flagship,40,SKU-0040,BBQ Grill Tools,Outdoor,TrailMark Outdoor,12,39.34,1.27,1.95,69,0,35,29.0,12.0,47.0,0,0.0,54.4,Healthy
+2026-01,1,Downtown Flagship,42,SKU-0042,Plush Bear,Toys,PlayWorks Toys Ltd.,9,88.78,2.86,4.53,88,0,37,53.0,24.0,94.0,0,0.0,30.7,Healthy
+2026-01,1,Downtown Flagship,44,SKU-0044,Board Game,Toys,PlayWorks Toys Ltd.,9,20.4,0.66,1.59,20,0,9,16.0,9.0,26.0,0,0.0,30.4,Healthy
+2026-01,1,Downtown Flagship,48,SKU-0048,Science Kit,Toys,PlayWorks Toys Ltd.,9,62.26,2.01,3.31,8,62,26,39.0,18.0,68.0,0,0.0,34.9,Healthy
+2026-01,2,Lakeside Mall,1,SKU-0001,Wireless Earbuds,Electronics,Apex Electronics Supply,7,41.86,1.35,2.25,39,0,15,22.0,11.0,41.0,0,0.0,28.9,Healthy
+2026-01,2,Lakeside Mall,2,SKU-0002,Bluetooth Speaker,Electronics,Apex Electronics Supply,7,43.7,1.41,2.15,16,43,16,23.0,11.0,43.0,0,0.0,41.9,Healthy
+2026-01,2,Lakeside Mall,5,SKU-0005,Laptop Stand,Electronics,Apex Electronics Supply,7,56.41,1.82,2.43,10,58,19,27.0,12.0,53.0,0,0.0,37.4,Healthy
+2026-01,2,Lakeside Mall,8,SKU-0008,Gaming Mouse,Electronics,Apex Electronics Supply,7,61.11,1.97,2.81,5,61,21,30.0,14.0,58.0,0,0.0,33.5,Healthy
+2026-01,2,Lakeside Mall,9,SKU-0009,Denim Jeans,Apparel,Northwind Apparel Co.,10,66.26,2.14,2.56,63,0,29,39.0,15.0,69.0,0,0.0,29.5,Healthy
+2026-01,2,Lakeside Mall,11,SKU-0011,Hooded Sweatshirt,Apparel,Northwind Apparel Co.,10,61.79,1.99,2.12,36,0,26,34.0,12.0,62.0,0,0.0,18.1,Healthy
+2026-01,2,Lakeside Mall,15,SKU-0015,Chino Pants,Apparel,Northwind Apparel Co.,10,49.44,1.59,1.99,43,0,22,29.0,11.0,52.0,0,0.0,27.0,Healthy
+2026-01,2,Lakeside Mall,16,SKU-0016,Rain Coat,Apparel,Northwind Apparel Co.,10,86.27,2.78,3.09,50,0,36,48.0,17.0,87.0,0,0.0,18.0,Healthy
+2026-01,2,Lakeside Mall,18,SKU-0018,Coffee Maker,Home & Kitchen,HomeGoods Wholesale,6,53.83,1.74,1.85,5,45,14,22.0,9.0,47.0,0,0.0,28.8,Healthy
+2026-01,2,Lakeside Mall,22,SKU-0022,Chef Knife,Home & Kitchen,HomeGoods Wholesale,6,69.53,2.24,2.21,36,0,18,26.0,10.0,58.0,0,0.0,16.1,Healthy
+2026-01,2,Lakeside Mall,23,SKU-0023,Throw Blanket,Home & Kitchen,HomeGoods Wholesale,6,110.87,3.58,3.05,79,0,29,40.0,14.0,91.0,0,0.0,22.1,Healthy
+2026-01,2,Lakeside Mall,24,SKU-0024,Air Fryer,Home & Kitchen,HomeGoods Wholesale,6,79.47,2.56,2.52,69,0,22,29.0,11.0,65.0,0,0.0,26.9,Healthy
+2026-01,2,Lakeside Mall,25,SKU-0025,Organic Coffee Beans,Grocery,FreshFarm Distributors,3,414.64,13.38,7.8,329,0,66,80.0,26.0,268.0,0,0.0,24.6,Healthy
+2026-01,2,Lakeside Mall,26,SKU-0026,Granola Bars,Grocery,FreshFarm Distributors,3,306.93,9.9,7.13,259,0,49,64.0,24.0,203.0,0,0.0,26.2,Healthy
+2026-01,2,Lakeside Mall,27,SKU-0027,Olive Oil,Grocery,FreshFarm Distributors,3,252.39,8.14,5.08,59,0,39,50.0,17.0,164.0,0,0.0,7.2,Healthy
+2026-01,2,Lakeside Mall,28,SKU-0028,Pasta Pack,Grocery,FreshFarm Distributors,3,301.48,9.73,5.81,94,0,50,59.0,20.0,196.0,0,0.0,9.7,Healthy
+2026-01,2,Lakeside Mall,29,SKU-0029,Sparkling Water 12pk,Grocery,FreshFarm Distributors,3,214.9,6.93,4.33,100,0,35,43.0,15.0,141.0,0,0.0,14.4,Healthy
+2026-01,2,Lakeside Mall,30,SKU-0030,Dark Chocolate,Grocery,FreshFarm Distributors,3,293.67,9.47,5.64,38,223,46,57.0,19.0,190.0,0,0.0,27.6,Healthy
+2026-01,2,Lakeside Mall,31,SKU-0031,Almond Butter,Grocery,FreshFarm Distributors,3,290.42,9.37,5.95,123,0,47,58.0,20.0,190.0,0,0.0,13.1,Healthy
+2026-01,2,Lakeside Mall,32,SKU-0032,Green Tea,Grocery,FreshFarm Distributors,3,194.44,6.27,4.35,169,0,32,41.0,15.0,129.0,0,0.0,26.9,Healthy
+2026-01,2,Lakeside Mall,35,SKU-0035,Insulated Bottle,Outdoor,TrailMark Outdoor,12,24.91,0.8,1.44,38,0,21,20.0,9.0,32.0,0,0.0,47.3,Healthy
+2026-01,2,Lakeside Mall,37,SKU-0037,Sunscreen SPF50,Outdoor,TrailMark Outdoor,12,30.32,0.98,1.26,47,0,26,21.0,8.0,35.0,0,0.0,48.1,Healthy
+2026-01,2,Lakeside Mall,38,SKU-0038,Cooler Box,Outdoor,TrailMark Outdoor,12,19.5,0.63,1.13,19,0,18,16.0,7.0,25.0,0,0.0,30.2,Healthy
+2026-01,2,Lakeside Mall,39,SKU-0039,Garden Hose,Outdoor,TrailMark Outdoor,12,17.34,0.56,1.01,20,0,15,15.0,7.0,23.0,0,0.0,35.8,Healthy
+2026-01,2,Lakeside Mall,40,SKU-0040,BBQ Grill Tools,Outdoor,TrailMark Outdoor,12,22.46,0.72,1.31,28,0,20,18.0,8.0,29.0,0,0.0,38.7,Healthy
+2026-01,2,Lakeside Mall,42,SKU-0042,Plush Bear,Toys,PlayWorks Toys Ltd.,9,59.96,1.93,3.16,2,64,26,37.0,17.0,65.0,0,0.0,34.1,Healthy
+2026-01,2,Lakeside Mall,45,SKU-0045,Puzzle 1000pc,Toys,PlayWorks Toys Ltd.,9,24.61,0.79,1.71,1,29,11,17.0,9.0,29.0,0,0.0,37.8,Healthy
+2026-01,3,Riverside Plaza,1,SKU-0001,Wireless Earbuds,Electronics,Apex Electronics Supply,7,45.48,1.47,2.11,14,42,15,22.0,10.0,43.0,0,0.0,38.2,Healthy
+2026-01,3,Riverside Plaza,2,SKU-0002,Bluetooth Speaker,Electronics,Apex Electronics Supply,7,38.37,1.24,2.03,8,37,13,20.0,10.0,38.0,0,0.0,36.4,Healthy
+2026-01,3,Riverside Plaza,4,SKU-0004,USB-C Charger,Electronics,Apex Electronics Supply,7,57.17,1.84,2.16,48,0,19,26.0,11.0,52.0,0,0.0,26.0,Healthy
+2026-01,3,Riverside Plaza,6,SKU-0006,Webcam HD,Electronics,Apex Electronics Supply,7,57.55,1.86,2.47,18,58,20,27.0,12.0,53.0,0,0.0,40.9,Healthy
+2026-01,3,Riverside Plaza,7,SKU-0007,Power Bank,Electronics,Apex Electronics Supply,7,32.33,1.04,1.59,26,0,12,17.0,8.0,32.0,0,0.0,24.9,Healthy
+2026-01,3,Riverside Plaza,8,SKU-0008,Gaming Mouse,Electronics,Apex Electronics Supply,7,89.56,2.89,3.76,2,97,31,42.0,18.0,83.0,0,0.0,34.3,Healthy
+2026-01,3,Riverside Plaza,9,SKU-0009,Denim Jeans,Apparel,Northwind Apparel Co.,10,112.5,3.63,3.74,68,0,46,61.0,21.0,112.0,0,0.0,18.7,Healthy
+2026-01,3,Riverside Plaza,10,SKU-0010,Cotton T-Shirt,Apparel,Northwind Apparel Co.,10,112.76,3.64,3.02,22,110,48,58.0,17.0,109.0,0,0.0,36.3,Healthy
+2026-01,3,Riverside Plaza,11,SKU-0011,Hooded Sweatshirt,Apparel,Northwind Apparel Co.,10,61.85,2.0,2.03,22,57,26,34.0,12.0,62.0,0,0.0,39.6,Healthy
+2026-01,3,Riverside Plaza,12,SKU-0012,Running Shoes,Apparel,Northwind Apparel Co.,10,116.1,3.75,3.62,87,0,49,62.0,20.0,115.0,0,0.0,23.2,Healthy
+2026-01,3,Riverside Plaza,13,SKU-0013,Winter Jacket,Apparel,Northwind Apparel Co.,10,154.66,4.99,4.43,141,0,64,80.0,25.0,150.0,0,0.0,28.3,Healthy
+2026-01,3,Riverside Plaza,14,SKU-0014,Wool Socks,Apparel,Northwind Apparel Co.,10,67.26,2.17,2.37,6,68,29,37.0,13.0,68.0,0,0.0,34.1,Healthy
+2026-01,3,Riverside Plaza,17,SKU-0017,Nonstick Pan,Home & Kitchen,HomeGoods Wholesale,6,120.74,3.89,3.16,1,94,30,42.0,14.0,97.0,0,0.0,24.4,Healthy
+2026-01,3,Riverside Plaza,19,SKU-0019,Bath Towel Set,Home & Kitchen,HomeGoods Wholesale,6,74.61,2.41,2.17,45,0,21,27.0,10.0,61.0,0,0.0,18.7,Healthy
+2026-01,3,Riverside Plaza,20,SKU-0020,Scented Candle,Home & Kitchen,HomeGoods Wholesale,6,96.67,3.12,3.12,51,0,26,36.0,14.0,80.0,0,0.0,16.4,Healthy
+2026-01,3,Riverside Plaza,22,SKU-0022,Chef Knife,Home & Kitchen,HomeGoods Wholesale,6,75.06,2.42,2.4,2,65,20,28.0,11.0,62.0,0,0.0,27.7,Healthy
+2026-01,3,Riverside Plaza,23,SKU-0023,Throw Blanket,Home & Kitchen,HomeGoods Wholesale,6,131.36,4.24,3.71,13,110,34,47.0,17.0,107.0,0,0.0,29.0,Healthy
+2026-01,3,Riverside Plaza,24,SKU-0024,Air Fryer,Home & Kitchen,HomeGoods Wholesale,6,69.3,2.24,2.28,50,0,19,26.0,10.0,58.0,0,0.0,22.4,Healthy
+2026-01,3,Riverside Plaza,25,SKU-0025,Organic Coffee Beans,Grocery,FreshFarm Distributors,3,439.64,14.18,7.28,177,0,71,82.0,25.0,281.0,0,0.0,12.5,Healthy
+2026-01,3,Riverside Plaza,26,SKU-0026,Granola Bars,Grocery,FreshFarm Distributors,3,319.13,10.29,6.19,149,0,50,63.0,21.0,208.0,0,0.0,14.5,Healthy
+2026-01,3,Riverside Plaza,27,SKU-0027,Olive Oil,Grocery,FreshFarm Distributors,3,268.37,8.66,5.35,44,208,45,53.0,18.0,175.0,0,0.0,29.1,Healthy
+2026-01,3,Riverside Plaza,28,SKU-0028,Pasta Pack,Grocery,FreshFarm Distributors,3,399.12,12.87,7.11,311,0,63,76.0,24.0,257.0,0,0.0,24.2,Healthy
+2026-01,3,Riverside Plaza,29,SKU-0029,Sparkling Water 12pk,Grocery,FreshFarm Distributors,3,255.88,8.25,5.08,53,0,40,51.0,17.0,167.0,0,0.0,6.4,Healthy
+2026-01,3,Riverside Plaza,30,SKU-0030,Dark Chocolate,Grocery,FreshFarm Distributors,3,303.07,9.78,7.14,139,0,49,64.0,24.0,201.0,0,0.0,14.2,Healthy
+2026-01,3,Riverside Plaza,31,SKU-0031,Almond Butter,Grocery,FreshFarm Distributors,3,275.8,8.9,4.96,32,216,45,53.0,17.0,178.0,0,0.0,27.9,Healthy
+2026-01,3,Riverside Plaza,32,SKU-0032,Green Tea,Grocery,FreshFarm Distributors,3,274.28,8.85,5.4,148,0,43,54.0,18.0,178.0,0,0.0,16.7,Healthy
+2026-01,3,Riverside Plaza,34,SKU-0034,Hiking Backpack,Outdoor,TrailMark Outdoor,12,41.42,1.34,1.73,74,0,36,29.0,11.0,48.0,0,0.0,55.4,Healthy
+2026-01,3,Riverside Plaza,35,SKU-0035,Insulated Bottle,Outdoor,TrailMark Outdoor,12,22.21,0.72,1.19,27,0,20,18.0,8.0,29.0,0,0.0,37.7,Healthy
+2026-01,3,Riverside Plaza,38,SKU-0038,Cooler Box,Outdoor,TrailMark Outdoor,12,18.76,0.61,1.16,33,0,17,15.0,7.0,24.0,0,0.0,54.5,Healthy
+2026-01,3,Riverside Plaza,39,SKU-0039,Garden Hose,Outdoor,TrailMark Outdoor,12,28.28,0.91,1.3,27,0,25,20.0,8.0,33.0,0,0.0,29.6,Healthy
+2026-01,3,Riverside Plaza,40,SKU-0040,BBQ Grill Tools,Outdoor,TrailMark Outdoor,12,28.86,0.93,1.35,50,0,24,22.0,9.0,36.0,0,0.0,53.7,Healthy
+2026-01,3,Riverside Plaza,48,SKU-0048,Science Kit,Toys,PlayWorks Toys Ltd.,9,53.11,1.71,3.25,9,54,21,35.0,17.0,59.0,0,0.0,36.8,Healthy
+2026-01,4,Harbor Point,1,SKU-0001,Wireless Earbuds,Electronics,Apex Electronics Supply,7,33.73,1.09,2.04,32,0,12,19.0,10.0,35.0,0,0.0,29.4,Healthy
+2026-01,4,Harbor Point,2,SKU-0002,Bluetooth Speaker,Electronics,Apex Electronics Supply,7,26.11,0.84,1.4,24,0,10,14.0,7.0,26.0,0,0.0,28.5,Healthy
+2026-01,4,Harbor Point,4,SKU-0004,USB-C Charger,Electronics,Apex Electronics Supply,7,53.87,1.74,2.57,12,51,18,27.0,13.0,52.0,0,0.0,36.3,Healthy
+2026-01,4,Harbor Point,5,SKU-0005,Laptop Stand,Electronics,Apex Electronics Supply,7,49.42,1.59,2.13,42,0,17,23.0,10.0,46.0,0,0.0,26.3,Healthy
+2026-01,4,Harbor Point,7,SKU-0007,Power Bank,Electronics,Apex Electronics Supply,7,26.04,0.84,1.47,8,28,10,14.0,7.0,26.0,0,0.0,42.9,Healthy
+2026-01,4,Harbor Point,8,SKU-0008,Gaming Mouse,Electronics,Apex Electronics Supply,7,50.5,1.63,2.32,3,49,18,25.0,11.0,48.0,0,0.0,31.9,Healthy
+2026-01,4,Harbor Point,10,SKU-0010,Cotton T-Shirt,Apparel,Northwind Apparel Co.,10,89.68,2.89,2.92,57,0,39,49.0,17.0,90.0,0,0.0,19.7,Healthy
+2026-01,4,Harbor Point,11,SKU-0011,Hooded Sweatshirt,Apparel,Northwind Apparel Co.,10,32.09,1.04,1.31,3,35,16,20.0,8.0,35.0,0,0.0,36.7,Healthy
+2026-01,4,Harbor Point,13,SKU-0013,Winter Jacket,Apparel,Northwind Apparel Co.,10,110.49,3.56,3.32,95,0,46,59.0,19.0,109.0,0,0.0,26.7,Healthy
+2026-01,4,Harbor Point,14,SKU-0014,Wool Socks,Apparel,Northwind Apparel Co.,10,45.97,1.48,1.56,16,44,20,26.0,9.0,47.0,0,0.0,40.5,Healthy
+2026-01,4,Harbor Point,15,SKU-0015,Chino Pants,Apparel,Northwind Apparel Co.,10,48.64,1.57,1.66,19,48,22,28.0,10.0,50.0,0,0.0,42.7,Healthy
+2026-01,4,Harbor Point,16,SKU-0016,Rain Coat,Apparel,Northwind Apparel Co.,10,75.93,2.45,2.59,66,0,33,42.0,15.0,77.0,0,0.0,26.9,Healthy
+2026-01,4,Harbor Point,17,SKU-0017,Nonstick Pan,Home & Kitchen,HomeGoods Wholesale,6,78.65,2.54,2.18,47,0,20,28.0,10.0,64.0,0,0.0,18.5,Healthy
+2026-01,4,Harbor Point,18,SKU-0018,Coffee Maker,Home & Kitchen,HomeGoods Wholesale,6,35.96,1.16,1.57,24,0,10,16.0,7.0,33.0,0,0.0,20.7,Healthy
+2026-01,4,Harbor Point,19,SKU-0019,Bath Towel Set,Home & Kitchen,HomeGoods Wholesale,6,52.41,1.69,1.98,11,44,15,21.0,9.0,45.0,0,0.0,32.5,Healthy
+2026-01,4,Harbor Point,20,SKU-0020,Scented Candle,Home & Kitchen,HomeGoods Wholesale,6,106.09,3.42,2.8,78,0,28,37.0,13.0,85.0,0,0.0,22.8,Healthy
+2026-01,4,Harbor Point,21,SKU-0021,Storage Bins,Home & Kitchen,HomeGoods Wholesale,6,59.59,1.92,2.12,45,0,16,24.0,10.0,51.0,0,0.0,23.4,Healthy
+2026-01,4,Harbor Point,22,SKU-0022,Chef Knife,Home & Kitchen,HomeGoods Wholesale,6,73.64,2.38,2.39,38,0,20,28.0,11.0,62.0,0,0.0,16.0,Healthy
+2026-01,4,Harbor Point,23,SKU-0023,Throw Blanket,Home & Kitchen,HomeGoods Wholesale,6,106.24,3.43,3.5,45,0,29,40.0,16.0,88.0,0,0.0,13.1,Healthy
+2026-01,4,Harbor Point,24,SKU-0024,Air Fryer,Home & Kitchen,HomeGoods Wholesale,6,57.94,1.87,1.83,34,0,16,22.0,8.0,49.0,0,0.0,18.2,Healthy
+2026-01,4,Harbor Point,25,SKU-0025,Organic Coffee Beans,Grocery,FreshFarm Distributors,3,381.31,12.3,7.1,151,0,62,74.0,24.0,247.0,0,0.0,12.3,Healthy
+2026-01,4,Harbor Point,26,SKU-0026,Granola Bars,Grocery,FreshFarm Distributors,3,197.85,6.38,4.55,117,0,33,42.0,16.0,132.0,0,0.0,18.3,Healthy
+2026-01,4,Harbor Point,27,SKU-0027,Olive Oil,Grocery,FreshFarm Distributors,3,217.62,7.02,4.41,26,166,36,44.0,15.0,143.0,0,0.0,27.3,Healthy
+2026-01,4,Harbor Point,28,SKU-0028,Pasta Pack,Grocery,FreshFarm Distributors,3,252.62,8.15,5.87,120,0,41,53.0,20.0,168.0,0,0.0,14.7,Healthy
+2026-01,4,Harbor Point,29,SKU-0029,Sparkling Water 12pk,Grocery,FreshFarm Distributors,3,188.76,6.09,3.91,101,0,29,38.0,13.0,124.0,0,0.0,16.6,Healthy
+2026-01,4,Harbor Point,30,SKU-0030,Dark Chocolate,Grocery,FreshFarm Distributors,3,197.78,6.38,4.35,133,0,32,41.0,15.0,131.0,0,0.0,20.8,Healthy
+2026-01,4,Harbor Point,31,SKU-0031,Almond Butter,Grocery,FreshFarm Distributors,3,263.07,8.49,5.8,176,0,42,54.0,20.0,173.0,0,0.0,20.7,Healthy
+2026-01,4,Harbor Point,32,SKU-0032,Green Tea,Grocery,FreshFarm Distributors,3,159.45,5.14,3.01,71,0,25,31.0,10.0,104.0,0,0.0,13.8,Healthy
+2026-01,4,Harbor Point,34,SKU-0034,Hiking Backpack,Outdoor,TrailMark Outdoor,12,20.04,0.65,1.23,34,0,19,17.0,8.0,27.0,0,0.0,52.6,Healthy
+2026-01,4,Harbor Point,35,SKU-0035,Insulated Bottle,Outdoor,TrailMark Outdoor,12,14.39,0.46,0.96,24,0,13,13.0,6.0,20.0,0,0.0,51.7,Healthy
+2026-01,4,Harbor Point,37,SKU-0037,Sunscreen SPF50,Outdoor,TrailMark Outdoor,12,33.43,1.08,1.44,47,0,30,24.0,9.0,40.0,0,0.0,43.6,Healthy
+2026-01,4,Harbor Point,38,SKU-0038,Cooler Box,Outdoor,TrailMark Outdoor,12,17.76,0.57,0.99,22,0,16,14.0,6.0,23.0,0,0.0,38.4,Healthy
+2026-01,4,Harbor Point,39,SKU-0039,Garden Hose,Outdoor,TrailMark Outdoor,12,13.56,0.44,0.94,18,0,12,12.0,6.0,19.0,0,0.0,41.2,Healthy
+2026-01,4,Harbor Point,40,SKU-0040,BBQ Grill Tools,Outdoor,TrailMark Outdoor,12,18.59,0.6,0.98,28,0,17,14.0,6.0,23.0,0,0.0,46.7,Healthy
+2026-01,4,Harbor Point,43,SKU-0043,RC Car,Toys,PlayWorks Toys Ltd.,9,62.33,2.01,3.48,61,0,26,40.0,19.0,69.0,0,0.0,30.3,Healthy
+2026-01,4,Harbor Point,44,SKU-0044,Board Game,Toys,PlayWorks Toys Ltd.,9,14.02,0.45,1.25,4,18,7,12.0,7.0,19.0,0,0.0,48.6,Healthy
+2026-01,4,Harbor Point,47,SKU-0047,Action Figure,Toys,PlayWorks Toys Ltd.,9,40.61,1.31,2.46,31,0,17,27.0,13.0,46.0,0,0.0,23.7,Healthy
+2026-01,5,Sunbelt Center,2,SKU-0002,Bluetooth Speaker,Electronics,Apex Electronics Supply,7,39.32,1.27,1.99,5,39,14,21.0,10.0,39.0,0,0.0,34.7,Healthy
+2026-01,5,Sunbelt Center,4,SKU-0004,USB-C Charger,Electronics,Apex Electronics Supply,7,76.48,2.47,3.58,8,70,25,37.0,17.0,72.0,0,0.0,31.6,Healthy
+2026-01,5,Sunbelt Center,6,SKU-0006,Webcam HD,Electronics,Apex Electronics Supply,7,72.48,2.34,2.48,43,0,25,31.0,12.0,64.0,0,0.0,18.4,Healthy
+2026-01,5,Sunbelt Center,8,SKU-0008,Gaming Mouse,Electronics,Apex Electronics Supply,7,69.11,2.23,3.09,66,0,24,33.0,15.0,65.0,0,0.0,29.6,Healthy
+2026-01,5,Sunbelt Center,10,SKU-0010,Cotton T-Shirt,Apparel,Northwind Apparel Co.,10,93.41,3.01,2.83,11,92,40,50.0,16.0,93.0,0,0.0,34.2,Healthy
+2026-01,5,Sunbelt Center,11,SKU-0011,Hooded Sweatshirt,Apparel,Northwind Apparel Co.,10,56.25,1.81,2.19,6,55,24,32.0,12.0,58.0,0,0.0,33.6,Healthy
+2026-01,5,Sunbelt Center,12,SKU-0012,Running Shoes,Apparel,Northwind Apparel Co.,10,118.7,3.83,3.94,38,105,49,65.0,22.0,119.0,0,0.0,37.3,Healthy
+2026-01,5,Sunbelt Center,13,SKU-0013,Winter Jacket,Apparel,Northwind Apparel Co.,10,85.34,2.75,2.47,10,87,38,45.0,14.0,84.0,0,0.0,35.2,Healthy
+2026-01,5,Sunbelt Center,14,SKU-0014,Wool Socks,Apparel,Northwind Apparel Co.,10,87.67,2.83,3.11,70,0,40,50.0,18.0,90.0,0,0.0,24.8,Healthy
+2026-01,5,Sunbelt Center,15,SKU-0015,Chino Pants,Apparel,Northwind Apparel Co.,10,62.25,2.01,2.51,7,57,27,37.0,14.0,66.0,0,0.0,31.9,Healthy
+2026-01,5,Sunbelt Center,16,SKU-0016,Rain Coat,Apparel,Northwind Apparel Co.,10,116.57,3.76,4.29,105,0,51,66.0,24.0,119.0,0,0.0,27.9,Healthy
+2026-01,5,Sunbelt Center,17,SKU-0017,Nonstick Pan,Home & Kitchen,HomeGoods Wholesale,6,94.95,3.06,2.72,6,78,25,34.0,12.0,77.0,0,0.0,27.4,Healthy
+2026-01,5,Sunbelt Center,19,SKU-0019,Bath Towel Set,Home & Kitchen,HomeGoods Wholesale,6,87.99,2.84,2.36,52,0,24,31.0,11.0,71.0,0,0.0,18.3,Healthy
+2026-01,5,Sunbelt Center,21,SKU-0021,Storage Bins,Home & Kitchen,HomeGoods Wholesale,6,75.58,2.44,2.19,15,61,20,28.0,10.0,63.0,0,0.0,31.2,Healthy
+2026-01,5,Sunbelt Center,22,SKU-0022,Chef Knife,Home & Kitchen,HomeGoods Wholesale,6,81.12,2.62,2.2,50,0,21,29.0,10.0,66.0,0,0.0,19.1,Healthy
+2026-01,5,Sunbelt Center,24,SKU-0024,Air Fryer,Home & Kitchen,HomeGoods Wholesale,6,68.26,2.2,2.17,33,0,19,26.0,10.0,57.0,0,0.0,15.0,Healthy
+2026-01,5,Sunbelt Center,25,SKU-0025,Organic Coffee Beans,Grocery,FreshFarm Distributors,3,386.31,12.46,7.22,194,0,62,74.0,24.0,249.0,0,0.0,15.6,Healthy
+2026-01,5,Sunbelt Center,26,SKU-0026,Granola Bars,Grocery,FreshFarm Distributors,3,268.3,8.65,5.42,164,0,44,53.0,18.0,175.0,0,0.0,18.9,Healthy
+2026-01,5,Sunbelt Center,27,SKU-0027,Olive Oil,Grocery,FreshFarm Distributors,3,301.86,9.74,5.41,47,227,49,57.0,18.0,194.0,0,0.0,28.1,Healthy
+2026-01,5,Sunbelt Center,28,SKU-0028,Pasta Pack,Grocery,FreshFarm Distributors,3,299.36,9.66,6.13,26,238,49,60.0,21.0,196.0,0,0.0,27.3,Healthy
+2026-01,5,Sunbelt Center,29,SKU-0029,Sparkling Water 12pk,Grocery,FreshFarm Distributors,3,232.85,7.51,4.69,62,0,38,47.0,16.0,153.0,0,0.0,8.3,Healthy
+2026-01,5,Sunbelt Center,30,SKU-0030,Dark Chocolate,Grocery,FreshFarm Distributors,3,360.56,11.63,7.01,57,271,58,71.0,24.0,234.0,0,0.0,28.2,Healthy
+2026-01,5,Sunbelt Center,31,SKU-0031,Almond Butter,Grocery,FreshFarm Distributors,3,274.21,8.85,4.71,74,0,43,52.0,16.0,176.0,0,0.0,8.4,Healthy
+2026-01,5,Sunbelt Center,32,SKU-0032,Green Tea,Grocery,FreshFarm Distributors,3,220.2,7.1,4.78,79,0,35,45.0,16.0,145.0,0,0.0,11.1,Healthy
+2026-01,5,Sunbelt Center,33,SKU-0033,Camping Tent,Outdoor,TrailMark Outdoor,12,49.86,1.61,1.84,72,0,42,32.0,11.0,55.0,0,0.0,44.8,Healthy
+2026-01,5,Sunbelt Center,34,SKU-0034,Hiking Backpack,Outdoor,TrailMark Outdoor,12,34.18,1.1,1.59,65,0,29,25.0,10.0,41.0,0,0.0,58.9,Healthy
+2026-01,5,Sunbelt Center,35,SKU-0035,Insulated Bottle,Outdoor,TrailMark Outdoor,12,17.01,0.55,1.04,17,0,15,15.0,7.0,23.0,0,0.0,31.0,Healthy
+2026-01,5,Sunbelt Center,36,SKU-0036,Folding Chair,Outdoor,TrailMark Outdoor,12,47.45,1.53,1.74,3,78,41,31.0,11.0,53.0,0,0.0,52.9,Healthy
+2026-01,5,Sunbelt Center,37,SKU-0037,Sunscreen SPF50,Outdoor,TrailMark Outdoor,12,37.26,1.2,1.67,47,0,35,26.0,10.0,43.0,0,0.0,39.1,Healthy
+2026-01,5,Sunbelt Center,39,SKU-0039,Garden Hose,Outdoor,TrailMark Outdoor,12,22.58,0.73,1.22,38,0,22,18.0,8.0,29.0,0,0.0,52.2,Healthy
+2026-01,5,Sunbelt Center,40,SKU-0040,BBQ Grill Tools,Outdoor,TrailMark Outdoor,12,36.22,1.17,1.52,58,0,32,26.0,10.0,43.0,0,0.0,49.6,Healthy
+2026-01,5,Sunbelt Center,41,SKU-0041,Building Blocks Set,Toys,PlayWorks Toys Ltd.,9,66.93,2.16,3.85,5,72,30,43.0,21.0,74.0,0,0.0,35.7,Healthy
+2026-01,5,Sunbelt Center,43,SKU-0043,RC Car,Toys,PlayWorks Toys Ltd.,9,89.71,2.89,4.78,74,0,35,54.0,25.0,95.0,0,0.0,25.6,Healthy
+2026-01,5,Sunbelt Center,47,SKU-0047,Action Figure,Toys,PlayWorks Toys Ltd.,9,41.66,1.34,2.4,40,0,18,27.0,13.0,46.0,0,0.0,29.8,Healthy
+2026-01,6,Gulf Coast Outlet,1,SKU-0001,Wireless Earbuds,Electronics,Apex Electronics Supply,7,26.11,0.84,1.53,23,0,9,15.0,8.0,27.0,0,0.0,27.3,Healthy
+2026-01,6,Gulf Coast Outlet,2,SKU-0002,Bluetooth Speaker,Electronics,Apex Electronics Supply,7,23.82,0.77,1.49,3,24,8,14.0,7.0,25.0,0,0.0,35.1,Healthy
+2026-01,6,Gulf Coast Outlet,5,SKU-0005,Laptop Stand,Electronics,Apex Electronics Supply,7,39.38,1.27,2.02,9,39,14,21.0,10.0,39.0,0,0.0,37.8,Healthy
+2026-01,6,Gulf Coast Outlet,7,SKU-0007,Power Bank,Electronics,Apex Electronics Supply,7,18.36,0.59,1.29,2,19,7,12.0,7.0,21.0,0,0.0,35.5,Healthy
+2026-01,6,Gulf Coast Outlet,10,SKU-0010,Cotton T-Shirt,Apparel,Northwind Apparel Co.,10,98.48,3.18,3.29,74,0,42,53.0,18.0,98.0,0,0.0,23.3,Healthy
+2026-01,6,Gulf Coast Outlet,11,SKU-0011,Hooded Sweatshirt,Apparel,Northwind Apparel Co.,10,50.64,1.63,2.16,36,0,21,30.0,12.0,53.0,0,0.0,22.0,Healthy
+2026-01,6,Gulf Coast Outlet,13,SKU-0013,Winter Jacket,Apparel,Northwind Apparel Co.,10,84.74,2.73,2.57,32,81,38,46.0,15.0,85.0,0,0.0,41.3,Healthy
+2026-01,6,Gulf Coast Outlet,14,SKU-0014,Wool Socks,Apparel,Northwind Apparel Co.,10,56.58,1.83,2.14,34,0,24,33.0,12.0,59.0,0,0.0,18.6,Healthy
+2026-01,6,Gulf Coast Outlet,15,SKU-0015,Chino Pants,Apparel,Northwind Apparel Co.,10,45.97,1.48,1.94,38,0,20,28.0,11.0,49.0,0,0.0,25.6,Healthy
+2026-01,6,Gulf Coast Outlet,17,SKU-0017,Nonstick Pan,Home & Kitchen,HomeGoods Wholesale,6,70.8,2.28,2.3,50,0,19,27.0,11.0,59.0,0,0.0,21.9,Healthy
+2026-01,6,Gulf Coast Outlet,18,SKU-0018,Coffee Maker,Home & Kitchen,HomeGoods Wholesale,6,41.79,1.35,1.51,26,0,12,17.0,7.0,36.0,0,0.0,19.3,Healthy
+2026-01,6,Gulf Coast Outlet,22,SKU-0022,Chef Knife,Home & Kitchen,HomeGoods Wholesale,6,50.46,1.63,1.8,25,0,14,20.0,8.0,43.0,0,0.0,15.4,Healthy
+2026-01,6,Gulf Coast Outlet,23,SKU-0023,Throw Blanket,Home & Kitchen,HomeGoods Wholesale,6,85.6,2.76,2.7,64,0,22,32.0,12.0,71.0,0,0.0,23.2,Healthy
+2026-01,6,Gulf Coast Outlet,24,SKU-0024,Air Fryer,Home & Kitchen,HomeGoods Wholesale,6,59.29,1.91,1.87,29,0,16,23.0,9.0,50.0,0,0.0,15.2,Healthy
+2026-01,6,Gulf Coast Outlet,25,SKU-0025,Organic Coffee Beans,Grocery,FreshFarm Distributors,3,209.82,6.77,4.86,90,0,33,45.0,17.0,140.0,0,0.0,13.3,Healthy
+2026-01,6,Gulf Coast Outlet,26,SKU-0026,Granola Bars,Grocery,FreshFarm Distributors,3,151.8,4.9,3.38,84,0,24,32.0,12.0,101.0,0,0.0,17.2,Healthy
+2026-01,6,Gulf Coast Outlet,27,SKU-0027,Olive Oil,Grocery,FreshFarm Distributors,3,147.71,4.76,3.49,64,0,24,32.0,12.0,99.0,0,0.0,13.4,Healthy
+2026-01,6,Gulf Coast Outlet,28,SKU-0028,Pasta Pack,Grocery,FreshFarm Distributors,3,178.76,5.77,4.07,46,0,29,38.0,14.0,119.0,0,0.0,8.0,Healthy
+2026-01,6,Gulf Coast Outlet,29,SKU-0029,Sparkling Water 12pk,Grocery,FreshFarm Distributors,3,152.71,4.93,3.71,90,0,25,33.0,13.0,102.0,0,0.0,18.3,Healthy
+2026-01,6,Gulf Coast Outlet,30,SKU-0030,Dark Chocolate,Grocery,FreshFarm Distributors,3,233.99,7.55,5.63,151,0,37,50.0,19.0,156.0,0,0.0,20.0,Healthy
+2026-01,6,Gulf Coast Outlet,31,SKU-0031,Almond Butter,Grocery,FreshFarm Distributors,3,206.34,6.66,4.94,165,0,33,44.0,17.0,138.0,0,0.0,24.8,Healthy
+2026-01,6,Gulf Coast Outlet,32,SKU-0032,Green Tea,Grocery,FreshFarm Distributors,3,177.55,5.73,3.88,28,133,29,36.0,13.0,117.0,0,0.0,28.1,Healthy
+2026-01,6,Gulf Coast Outlet,34,SKU-0034,Hiking Backpack,Outdoor,TrailMark Outdoor,12,24.45,0.79,1.04,32,0,22,18.0,7.0,30.0,0,0.0,40.6,Healthy
+2026-01,6,Gulf Coast Outlet,36,SKU-0036,Folding Chair,Outdoor,TrailMark Outdoor,12,32.94,1.06,1.49,42,0,29,23.0,9.0,38.0,0,0.0,39.5,Healthy
+2026-01,6,Gulf Coast Outlet,37,SKU-0037,Sunscreen SPF50,Outdoor,TrailMark Outdoor,12,24.29,0.78,1.23,47,0,22,19.0,8.0,30.0,0,0.0,60.0,Healthy
+2026-01,6,Gulf Coast Outlet,38,SKU-0038,Cooler Box,Outdoor,TrailMark Outdoor,12,14.14,0.46,0.85,24,0,12,12.0,6.0,19.0,0,0.0,52.6,Healthy
+2026-01,6,Gulf Coast Outlet,39,SKU-0039,Garden Hose,Outdoor,TrailMark Outdoor,12,13.22,0.43,0.93,19,0,13,12.0,6.0,18.0,0,0.0,44.5,Healthy
+2026-01,6,Gulf Coast Outlet,40,SKU-0040,BBQ Grill Tools,Outdoor,TrailMark Outdoor,12,14.01,0.45,0.9,2,24,13,12.0,6.0,19.0,0,0.0,57.5,Healthy
+2026-01,6,Gulf Coast Outlet,42,SKU-0042,Plush Bear,Toys,PlayWorks Toys Ltd.,9,35.8,1.15,2.67,33,0,15,26.0,14.0,43.0,0,0.0,28.6,Healthy
+2026-01,6,Gulf Coast Outlet,43,SKU-0043,RC Car,Toys,PlayWorks Toys Ltd.,9,49.56,1.6,2.91,38,0,22,32.0,16.0,55.0,0,0.0,23.8,Healthy
+2026-01,6,Gulf Coast Outlet,45,SKU-0045,Puzzle 1000pc,Toys,PlayWorks Toys Ltd.,9,20.93,0.68,1.66,18,0,9,16.0,9.0,26.0,0,0.0,26.7,Healthy
+2026-01,7,Pacific Heights,1,SKU-0001,Wireless Earbuds,Electronics,Apex Electronics Supply,7,55.52,1.79,2.57,29,0,19,27.0,12.0,53.0,0,0.0,16.2,Healthy
+2026-01,7,Pacific Heights,2,SKU-0002,Bluetooth Speaker,Electronics,Apex Electronics Supply,7,35.13,1.13,1.71,24,0,12,18.0,8.0,34.0,0,0.0,21.2,Healthy
+2026-01,7,Pacific Heights,5,SKU-0005,Laptop Stand,Electronics,Apex Electronics Supply,7,59.46,1.92,2.78,10,60,20,29.0,13.0,56.0,0,0.0,36.5,Healthy
+2026-01,7,Pacific Heights,8,SKU-0008,Gaming Mouse,Electronics,Apex Electronics Supply,7,85.69,2.76,3.41,4,81,29,39.0,16.0,78.0,0,0.0,30.8,Healthy
+2026-01,7,Pacific Heights,9,SKU-0009,Denim Jeans,Apparel,Northwind Apparel Co.,10,73.6,2.37,2.84,65,0,34,43.0,16.0,77.0,0,0.0,27.4,Healthy
+2026-01,7,Pacific Heights,11,SKU-0011,Hooded Sweatshirt,Apparel,Northwind Apparel Co.,10,76.8,2.48,3.18,62,0,34,46.0,18.0,81.0,0,0.0,25.0,Healthy
+2026-01,7,Pacific Heights,13,SKU-0013,Winter Jacket,Apparel,Northwind Apparel Co.,10,128.98,4.16,3.73,68,0,55,67.0,21.0,126.0,0,0.0,16.3,Healthy
+2026-01,7,Pacific Heights,15,SKU-0015,Chino Pants,Apparel,Northwind Apparel Co.,10,79.47,2.56,2.46,18,80,36,43.0,14.0,79.0,0,0.0,38.2,Healthy
+2026-01,7,Pacific Heights,16,SKU-0016,Rain Coat,Apparel,Northwind Apparel Co.,10,122.1,3.94,4.08,46,115,52,67.0,23.0,123.0,0,0.0,40.9,Healthy
+2026-01,7,Pacific Heights,17,SKU-0017,Nonstick Pan,Home & Kitchen,HomeGoods Wholesale,6,146.91,4.74,3.6,117,0,38,50.0,16.0,117.0,0,0.0,24.7,Healthy
+2026-01,7,Pacific Heights,18,SKU-0018,Coffee Maker,Home & Kitchen,HomeGoods Wholesale,6,76.71,2.47,2.25,17,61,20,28.0,10.0,63.0,0,0.0,31.5,Healthy
+2026-01,7,Pacific Heights,20,SKU-0020,Scented Candle,Home & Kitchen,HomeGoods Wholesale,6,144.89,4.67,3.69,11,124,38,50.0,17.0,116.0,0,0.0,28.9,Healthy
+2026-01,7,Pacific Heights,21,SKU-0021,Storage Bins,Home & Kitchen,HomeGoods Wholesale,6,120.67,3.89,3.1,1,104,30,42.0,14.0,97.0,0,0.0,27.0,Healthy
+2026-01,7,Pacific Heights,22,SKU-0022,Chef Knife,Home & Kitchen,HomeGoods Wholesale,6,128.82,4.16,3.55,13,102,33,46.0,16.0,105.0,0,0.0,27.7,Healthy
+2026-01,7,Pacific Heights,23,SKU-0023,Throw Blanket,Home & Kitchen,HomeGoods Wholesale,6,152.29,4.91,3.89,6,129,39,52.0,17.0,121.0,0,0.0,27.5,Healthy
+2026-01,7,Pacific Heights,25,SKU-0025,Organic Coffee Beans,Grocery,FreshFarm Distributors,3,562.43,18.14,9.84,230,0,89,106.0,33.0,360.0,0,0.0,12.7,Healthy
+2026-01,7,Pacific Heights,26,SKU-0026,Granola Bars,Grocery,FreshFarm Distributors,3,272.01,8.77,5.37,84,0,44,54.0,18.0,177.0,0,0.0,9.6,Healthy
+2026-01,7,Pacific Heights,27,SKU-0027,Olive Oil,Grocery,FreshFarm Distributors,3,331.47,10.69,6.84,116,0,53,66.0,23.0,216.0,0,0.0,10.8,Healthy
+2026-01,7,Pacific Heights,28,SKU-0028,Pasta Pack,Grocery,FreshFarm Distributors,3,430.02,13.87,8.75,172,0,69,85.0,29.0,280.0,0,0.0,12.4,Healthy
+2026-01,7,Pacific Heights,29,SKU-0029,Sparkling Water 12pk,Grocery,FreshFarm Distributors,3,307.08,9.91,5.76,185,0,48,60.0,20.0,199.0,0,0.0,18.7,Healthy
+2026-01,7,Pacific Heights,30,SKU-0030,Dark Chocolate,Grocery,FreshFarm Distributors,3,303.75,9.8,6.31,149,0,50,61.0,21.0,199.0,0,0.0,15.2,Healthy
+2026-01,7,Pacific Heights,31,SKU-0031,Almond Butter,Grocery,FreshFarm Distributors,3,285.27,9.2,5.94,151,0,46,57.0,20.0,186.0,0,0.0,16.4,Healthy
+2026-01,7,Pacific Heights,32,SKU-0032,Green Tea,Grocery,FreshFarm Distributors,3,209.75,6.77,4.0,57,0,35,42.0,14.0,137.0,0,0.0,8.4,Healthy
+2026-01,7,Pacific Heights,33,SKU-0033,Camping Tent,Outdoor,TrailMark Outdoor,12,47.91,1.55,1.95,4,83,42,33.0,12.0,55.0,0,0.0,56.3,Healthy
+2026-01,7,Pacific Heights,34,SKU-0034,Hiking Backpack,Outdoor,TrailMark Outdoor,12,34.68,1.12,1.63,45,0,29,25.0,10.0,41.0,0,0.0,40.2,Healthy
+2026-01,7,Pacific Heights,35,SKU-0035,Insulated Bottle,Outdoor,TrailMark Outdoor,12,18.34,0.59,0.97,29,0,17,14.0,6.0,23.0,0,0.0,49.0,Healthy
+2026-01,7,Pacific Heights,36,SKU-0036,Folding Chair,Outdoor,TrailMark Outdoor,12,61.92,2.0,1.99,110,0,54,38.0,12.0,66.0,0,0.0,55.1,Healthy
+2026-01,7,Pacific Heights,39,SKU-0039,Garden Hose,Outdoor,TrailMark Outdoor,12,28.28,0.91,1.33,32,0,25,20.0,8.0,33.0,0,0.0,35.1,Healthy
+2026-01,7,Pacific Heights,40,SKU-0040,BBQ Grill Tools,Outdoor,TrailMark Outdoor,12,28.36,0.91,1.31,3,47,25,20.0,8.0,33.0,0,0.0,54.7,Healthy
+2026-01,7,Pacific Heights,42,SKU-0042,Plush Bear,Toys,PlayWorks Toys Ltd.,9,65.42,2.11,3.53,11,68,28,41.0,19.0,71.0,0,0.0,37.4,Healthy
+2026-01,7,Pacific Heights,43,SKU-0043,RC Car,Toys,PlayWorks Toys Ltd.,9,85.16,2.75,4.66,71,0,37,53.0,25.0,92.0,0,0.0,25.8,Healthy
+2026-01,7,Pacific Heights,45,SKU-0045,Puzzle 1000pc,Toys,PlayWorks Toys Ltd.,9,50.22,1.62,2.79,45,0,21,32.0,15.0,55.0,0,0.0,27.8,Healthy
+2026-01,7,Pacific Heights,48,SKU-0048,Science Kit,Toys,PlayWorks Toys Ltd.,9,83.06,2.68,4.68,83,0,36,52.0,25.0,90.0,0,0.0,31.0,Healthy
+2026-01,8,Desert Ridge,1,SKU-0001,Wireless Earbuds,Electronics,Apex Electronics Supply,7,31.25,1.01,1.66,23,0,11,17.0,8.0,32.0,0,0.0,22.8,Healthy
+2026-01,8,Desert Ridge,3,SKU-0003,Smart Watch,Electronics,Apex Electronics Supply,7,27.5,0.89,1.44,4,29,10,15.0,7.0,28.0,0,0.0,37.2,Healthy
+2026-01,8,Desert Ridge,4,SKU-0004,USB-C Charger,Electronics,Apex Electronics Supply,7,49.48,1.6,2.44,15,48,17,25.0,12.0,48.0,0,0.0,39.5,Healthy
+2026-01,8,Desert Ridge,5,SKU-0005,Laptop Stand,Electronics,Apex Electronics Supply,7,34.17,1.1,1.54,26,0,12,17.0,8.0,33.0,0,0.0,23.6,Healthy
+2026-01,8,Desert Ridge,8,SKU-0008,Gaming Mouse,Electronics,Apex Electronics Supply,7,47.51,1.53,2.1,7,48,16,23.0,10.0,45.0,0,0.0,35.9,Healthy
+2026-01,8,Desert Ridge,9,SKU-0009,Denim Jeans,Apparel,Northwind Apparel Co.,10,36.63,1.18,1.47,23,0,17,22.0,9.0,39.0,0,0.0,19.5,Healthy
+2026-01,8,Desert Ridge,12,SKU-0012,Running Shoes,Apparel,Northwind Apparel Co.,10,74.6,2.41,2.49,28,70,32,41.0,14.0,75.0,0,0.0,40.7,Healthy
+2026-01,8,Desert Ridge,13,SKU-0013,Winter Jacket,Apparel,Northwind Apparel Co.,10,70.59,2.28,2.09,43,0,31,38.0,12.0,70.0,0,0.0,18.9,Healthy
+2026-01,8,Desert Ridge,14,SKU-0014,Wool Socks,Apparel,Northwind Apparel Co.,10,56.78,1.83,2.12,18,52,23,33.0,12.0,59.0,0,0.0,38.2,Healthy
+2026-01,8,Desert Ridge,15,SKU-0015,Chino Pants,Apparel,Northwind Apparel Co.,10,37.5,1.21,1.55,8,38,16,23.0,9.0,40.0,0,0.0,38.0,Healthy
+2026-01,8,Desert Ridge,16,SKU-0016,Rain Coat,Apparel,Northwind Apparel Co.,10,82.87,2.67,2.37,46,0,35,43.0,13.0,81.0,0,0.0,17.2,Healthy
+2026-01,8,Desert Ridge,17,SKU-0017,Nonstick Pan,Home & Kitchen,HomeGoods Wholesale,6,48.67,1.57,1.65,6,42,14,19.0,8.0,41.0,0,0.0,30.6,Healthy
+2026-01,8,Desert Ridge,18,SKU-0018,Coffee Maker,Home & Kitchen,HomeGoods Wholesale,6,35.14,1.13,1.3,21,0,10,14.0,6.0,30.0,0,0.0,18.5,Healthy
+2026-01,8,Desert Ridge,19,SKU-0019,Bath Towel Set,Home & Kitchen,HomeGoods Wholesale,6,36.04,1.16,1.57,24,0,10,16.0,7.0,33.0,0,0.0,20.6,Healthy
+2026-01,8,Desert Ridge,20,SKU-0020,Scented Candle,Home & Kitchen,HomeGoods Wholesale,6,64.3,2.07,2.07,10,50,16,25.0,10.0,55.0,0,0.0,28.9,Healthy
+2026-01,8,Desert Ridge,21,SKU-0021,Storage Bins,Home & Kitchen,HomeGoods Wholesale,6,57.34,1.85,2.04,3,47,16,22.0,9.0,48.0,0,0.0,27.0,Healthy
+2026-01,8,Desert Ridge,25,SKU-0025,Organic Coffee Beans,Grocery,FreshFarm Distributors,3,169.22,5.46,3.41,26,126,27,34.0,12.0,111.0,0,0.0,27.8,Healthy
+2026-01,8,Desert Ridge,26,SKU-0026,Granola Bars,Grocery,FreshFarm Distributors,3,159.6,5.15,4.06,124,0,26,35.0,14.0,108.0,0,0.0,24.1,Healthy
+2026-01,8,Desert Ridge,27,SKU-0027,Olive Oil,Grocery,FreshFarm Distributors,3,253.0,8.16,4.25,78,0,40,48.0,15.0,163.0,0,0.0,9.6,Healthy
+2026-01,8,Desert Ridge,28,SKU-0028,Pasta Pack,Grocery,FreshFarm Distributors,3,262.92,8.48,4.64,182,0,41,50.0,16.0,169.0,0,0.0,21.5,Healthy
+2026-01,8,Desert Ridge,29,SKU-0029,Sparkling Water 12pk,Grocery,FreshFarm Distributors,3,145.44,4.69,3.01,95,0,24,29.0,10.0,95.0,0,0.0,20.2,Healthy
+2026-01,8,Desert Ridge,30,SKU-0030,Dark Chocolate,Grocery,FreshFarm Distributors,3,211.87,6.83,4.63,48,0,34,44.0,16.0,140.0,0,0.0,7.0,Healthy
+2026-01,8,Desert Ridge,31,SKU-0031,Almond Butter,Grocery,FreshFarm Distributors,3,153.31,4.95,3.62,69,0,26,32.0,12.0,102.0,0,0.0,14.0,Healthy
+2026-01,8,Desert Ridge,32,SKU-0032,Green Tea,Grocery,FreshFarm Distributors,3,154.9,5.0,3.38,25,116,25,32.0,12.0,102.0,0,0.0,28.2,Healthy
+2026-01,8,Desert Ridge,34,SKU-0034,Hiking Backpack,Outdoor,TrailMark Outdoor,12,18.26,0.59,0.93,32,0,17,14.0,6.0,23.0,0,0.0,54.3,Healthy
+2026-01,8,Desert Ridge,35,SKU-0035,Insulated Bottle,Outdoor,TrailMark Outdoor,12,12.1,0.39,0.95,23,0,11,12.0,6.0,18.0,0,0.0,58.9,Healthy
+2026-01,8,Desert Ridge,36,SKU-0036,Folding Chair,Outdoor,TrailMark Outdoor,12,27.2,0.88,1.36,36,0,24,21.0,9.0,34.0,0,0.0,41.0,Healthy
+2026-01,8,Desert Ridge,37,SKU-0037,Sunscreen SPF50,Outdoor,TrailMark Outdoor,12,24.83,0.8,1.22,47,0,23,19.0,8.0,31.0,0,0.0,58.7,Healthy
+2026-01,8,Desert Ridge,38,SKU-0038,Cooler Box,Outdoor,TrailMark Outdoor,12,13.02,0.42,0.83,18,0,12,11.0,5.0,17.0,0,0.0,42.9,Healthy
+2026-01,8,Desert Ridge,39,SKU-0039,Garden Hose,Outdoor,TrailMark Outdoor,12,17.05,0.55,0.85,27,0,15,14.0,6.0,22.0,0,0.0,49.1,Healthy
+2026-01,8,Desert Ridge,40,SKU-0040,BBQ Grill Tools,Outdoor,TrailMark Outdoor,12,21.0,0.68,1.09,33,0,19,16.0,7.0,26.0,0,0.0,48.7,Healthy
+2026-01,8,Desert Ridge,43,SKU-0043,RC Car,Toys,PlayWorks Toys Ltd.,9,53.31,1.72,2.74,23,53,23,33.0,15.0,58.0,0,0.0,44.2,Healthy
+2026-01,8,Desert Ridge,44,SKU-0044,Board Game,Toys,PlayWorks Toys Ltd.,9,11.19,0.36,0.86,3,12,5,9.0,5.0,15.0,0,0.0,41.6,Healthy
+2026-01,8,Desert Ridge,45,SKU-0045,Puzzle 1000pc,Toys,PlayWorks Toys Ltd.,9,28.04,0.9,2.01,3,30,13,21.0,11.0,34.0,0,0.0,36.5,Healthy
+2026-01,8,Desert Ridge,48,SKU-0048,Science Kit,Toys,PlayWorks Toys Ltd.,9,35.67,1.15,2.22,30,0,14,24.0,12.0,41.0,0,0.0,26.1,Healthy

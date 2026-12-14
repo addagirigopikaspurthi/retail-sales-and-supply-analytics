@@ -1,0 +1,25 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_ProTooling = ["DevMode"]
+
+annotation PBI_QueryOrder = ["DataFolder", "dim_date", "dim_product", "dim_store", "dim_supplier", "fact_sales", "fact_inventory_weekly", "fact_purchase_orders", "fact_demand_forecast", "reorder_plan"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref table dim_date
+ref table dim_product
+ref table dim_store
+ref table dim_supplier
+ref table fact_sales
+ref table fact_inventory_weekly
+ref table fact_purchase_orders
+ref table fact_demand_forecast
+ref table reorder_plan
+
+ref cultureInfo en-US

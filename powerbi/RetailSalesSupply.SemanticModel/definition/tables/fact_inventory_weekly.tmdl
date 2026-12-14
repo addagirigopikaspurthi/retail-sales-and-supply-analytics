@@ -1,0 +1,144 @@
+table fact_inventory_weekly
+	lineageTag: fd614e08-efdd-5224-a8df-17e2a77cec9f
+
+	measure 'Avg Inventory Value' = AVERAGEX ( VALUES ( fact_inventory_weekly[week_end_date] ), CALCULATE ( SUM ( fact_inventory_weekly[inventory_value] ) ) )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Inventory
+		lineageTag: bff06d6b-9c86-5d8d-8654-60b5552c2a61
+
+	measure 'Inventory Value Latest' = CALCULATE ( SUM ( fact_inventory_weekly[inventory_value] ), LASTDATE ( fact_inventory_weekly[week_end_date] ) )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Inventory
+		lineageTag: 7794c939-ac34-54ed-837d-fa0d50bdf572
+
+	measure 'Inventory Turnover' = DIVIDE ( [COGS], [Avg Inventory Value] ) * DIVIDE ( 365, COUNTROWS ( VALUES ( fact_sales[sale_date] ) ) )
+		formatString: #,0.0
+		displayFolder: Inventory
+		lineageTag: dfede44a-5b79-5808-8c28-a862a352d96e
+
+	measure 'Lost Sales Units' = SUM ( fact_inventory_weekly[lost_sales_units] )
+		formatString: #,0
+		displayFolder: Inventory
+		lineageTag: a1af64cb-be6d-5847-9347-562c9c4ef47e
+
+	measure 'Fill Rate %' = VAR sold = SUM ( fact_inventory_weekly[units_sold_week] ) RETURN DIVIDE ( sold, sold + [Lost Sales Units] )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: Inventory
+		lineageTag: a0d23f87-3a4c-5a37-a1af-2f0d4c37a656
+
+	measure 'Est Lost Revenue' = SUMX ( fact_inventory_weekly, fact_inventory_weekly[lost_sales_units] * RELATED ( dim_product[unit_price] ) )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Inventory
+		lineageTag: 72c699b3-e769-5057-b41d-5721b70efcf7
+
+	measure 'Stockout Days' = SUM ( fact_inventory_weekly[stockout_days] )
+		formatString: #,0
+		displayFolder: Inventory
+		lineageTag: 20b1582e-fddb-52ce-a3eb-9bfb4fbb0565
+
+	column week_end_date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: f5ba768e-f53e-53b0-8e6a-d744e7f83d8e
+		summarizeBy: none
+		sourceColumn: week_end_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column store_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 3e1476e1-f618-5ae9-aa22-7b1133b74f62
+		summarizeBy: none
+		sourceColumn: store_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column product_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 466fa31b-7624-54e8-8e83-5e7b98f21fcb
+		summarizeBy: none
+		sourceColumn: product_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column on_hand_units
+		dataType: int64
+		formatString: #,0
+		lineageTag: 1c6ad045-be19-51e9-82ed-1f9abdfa489d
+		summarizeBy: sum
+		sourceColumn: on_hand_units
+
+		annotation SummarizationSetBy = Automatic
+
+	column on_order_units
+		dataType: int64
+		formatString: #,0
+		lineageTag: fa07919b-8dd9-57b5-856e-0e5f8435d6ba
+		summarizeBy: sum
+		sourceColumn: on_order_units
+
+		annotation SummarizationSetBy = Automatic
+
+	column units_sold_week
+		dataType: int64
+		formatString: #,0
+		lineageTag: 92d4293d-69bf-5031-bc2f-c237dfbcc394
+		summarizeBy: sum
+		sourceColumn: units_sold_week
+
+		annotation SummarizationSetBy = Automatic
+
+	column lost_sales_units
+		dataType: int64
+		formatString: #,0
+		lineageTag: f66e62be-220c-54bb-8adf-cddd8cf9f0b6
+		summarizeBy: sum
+		sourceColumn: lost_sales_units
+
+		annotation SummarizationSetBy = Automatic
+
+	column stockout_days
+		dataType: int64
+		formatString: #,0
+		lineageTag: c295e265-bf2e-5abc-8f4d-33ed4061b785
+		summarizeBy: sum
+		sourceColumn: stockout_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column reorder_point
+		dataType: int64
+		formatString: 0
+		lineageTag: f67893d6-ea35-5fcf-b394-dbf1c0e1e494
+		summarizeBy: none
+		sourceColumn: reorder_point
+
+		annotation SummarizationSetBy = Automatic
+
+	column inventory_value
+		dataType: double
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 5f3cc089-a446-5bfe-aa71-50c811318124
+		summarizeBy: sum
+		sourceColumn: inventory_value
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_inventory_weekly = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_inventory_weekly.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"week_end_date", type date}, {"store_id", Int64.Type}, {"product_id", Int64.Type}, {"on_hand_units", Int64.Type}, {"on_order_units", Int64.Type}, {"units_sold_week", Int64.Type}, {"lost_sales_units", Int64.Type}, {"stockout_days", Int64.Type}, {"reorder_point", Int64.Type}, {"inventory_value", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,7 @@
+expression DataFolder = "C:\RetailAnalytics\powerbi\data\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 1bcf2ba3-03a9-5953-bf33-7fa93ab76e2a
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+

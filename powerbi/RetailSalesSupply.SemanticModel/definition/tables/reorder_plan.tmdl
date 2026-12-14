@@ -1,0 +1,223 @@
+table reorder_plan
+	lineageTag: 9c449062-1bd4-56bd-a190-324f2b299102
+
+	measure 'SKUs To Reorder' = CALCULATE ( COUNTROWS ( reorder_plan ), reorder_plan[suggested_order_qty] > 0 )
+		formatString: #,0
+		displayFolder: Replenishment
+		lineageTag: b030104d-47ef-5f0a-b191-b155c4714f62
+
+	measure 'Suggested PO Value' = SUM ( reorder_plan[suggested_order_cost] )
+		formatString: \$#,0;(\$#,0);\$#,0
+		displayFolder: Replenishment
+		lineageTag: 199cc589-c291-5429-b51a-f6d2e4ba6130
+
+	measure 'Stocked Out SKUs' = CALCULATE ( COUNTROWS ( reorder_plan ), reorder_plan[status] = "Stocked out - expedite" )
+		formatString: #,0
+		displayFolder: Replenishment
+		lineageTag: 16c558c9-a89a-5d46-9c5a-4414613061a1
+
+	column forecast_month
+		dataType: string
+		lineageTag: 57179559-92e2-5344-999e-05c595fbae03
+		summarizeBy: none
+		sourceColumn: forecast_month
+
+		annotation SummarizationSetBy = Automatic
+
+	column store_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 89755d06-5d67-5234-8ccd-457c084b633e
+		summarizeBy: none
+		sourceColumn: store_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column store_name
+		dataType: string
+		lineageTag: 648b1bfe-747d-5b81-96f1-4cc2c935102b
+		summarizeBy: none
+		sourceColumn: store_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column product_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 4d82a4de-3812-5142-a1c8-7c77ec2c5740
+		summarizeBy: none
+		sourceColumn: product_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column sku
+		dataType: string
+		lineageTag: 3773c4be-d705-58e2-8b36-8829604cbef4
+		summarizeBy: none
+		sourceColumn: sku
+
+		annotation SummarizationSetBy = Automatic
+
+	column product_name
+		dataType: string
+		lineageTag: 0e77be55-a39e-520d-80e9-f420d0450479
+		summarizeBy: none
+		sourceColumn: product_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column category
+		dataType: string
+		lineageTag: acc91ba8-9c99-5712-a307-7e5e65da972a
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	column supplier_name
+		dataType: string
+		lineageTag: 62705756-562a-587a-98d2-e28c89a3463d
+		summarizeBy: none
+		sourceColumn: supplier_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column lead_time_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 6d6a673b-3975-5302-9d0c-4c1e8efd19ec
+		summarizeBy: none
+		sourceColumn: lead_time_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column fc_month_units
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d26a33ef-8baa-5436-a249-63c17c1abaff
+		summarizeBy: none
+		sourceColumn: fc_month_units
+
+		annotation SummarizationSetBy = Automatic
+
+	column fc_daily_units
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 73046b60-4f08-57c6-b3eb-b1638c310294
+		summarizeBy: none
+		sourceColumn: fc_daily_units
+
+		annotation SummarizationSetBy = Automatic
+
+	column daily_std
+		dataType: double
+		formatString: #,0.00
+		lineageTag: df55b744-a32d-55c8-a585-f931e906cd4c
+		summarizeBy: none
+		sourceColumn: daily_std
+
+		annotation SummarizationSetBy = Automatic
+
+	column on_hand_units
+		dataType: int64
+		formatString: 0
+		lineageTag: 63f5485e-66f0-56c2-8fff-f56503be4131
+		summarizeBy: none
+		sourceColumn: on_hand_units
+
+		annotation SummarizationSetBy = Automatic
+
+	column on_order_units
+		dataType: int64
+		formatString: 0
+		lineageTag: 2190a9cf-4352-56f4-94dd-f1f826100cd6
+		summarizeBy: none
+		sourceColumn: on_order_units
+
+		annotation SummarizationSetBy = Automatic
+
+	column current_reorder_point
+		dataType: int64
+		formatString: 0
+		lineageTag: 7463d370-f56e-585f-840d-cf92dcfd537f
+		summarizeBy: none
+		sourceColumn: current_reorder_point
+
+		annotation SummarizationSetBy = Automatic
+
+	column recommended_reorder_point
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c7235c2b-adfb-5fcc-843a-903f49f9efcb
+		summarizeBy: none
+		sourceColumn: recommended_reorder_point
+
+		annotation SummarizationSetBy = Automatic
+
+	column safety_stock
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1fafb741-12f8-5257-a39e-a9f73b7b8c88
+		summarizeBy: none
+		sourceColumn: safety_stock
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_up_to
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4dd532dd-1197-57ba-bcf7-587a2c291548
+		summarizeBy: none
+		sourceColumn: order_up_to
+
+		annotation SummarizationSetBy = Automatic
+
+	column suggested_order_qty
+		dataType: int64
+		formatString: 0
+		lineageTag: 886a5ee7-26c5-5ca7-be30-be446c786d9a
+		summarizeBy: none
+		sourceColumn: suggested_order_qty
+
+		annotation SummarizationSetBy = Automatic
+
+	column suggested_order_cost
+		dataType: double
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: aa330e95-6896-5570-a5d9-a9b448147224
+		summarizeBy: none
+		sourceColumn: suggested_order_cost
+
+		annotation SummarizationSetBy = Automatic
+
+	column days_of_cover
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1c334939-b524-58ed-a2bf-e60e5390b236
+		summarizeBy: none
+		sourceColumn: days_of_cover
+
+		annotation SummarizationSetBy = Automatic
+
+	column status
+		dataType: string
+		lineageTag: 694d5573-2ab8-581b-9024-6c272dd5146e
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = Automatic
+
+	partition reorder_plan = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "reorder_plan.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"forecast_month", type text}, {"store_id", Int64.Type}, {"store_name", type text}, {"product_id", Int64.Type}, {"sku", type text}, {"product_name", type text}, {"category", type text}, {"supplier_name", type text}, {"lead_time_days", Int64.Type}, {"fc_month_units", type number}, {"fc_daily_units", type number}, {"daily_std", type number}, {"on_hand_units", Int64.Type}, {"on_order_units", Int64.Type}, {"current_reorder_point", Int64.Type}, {"recommended_reorder_point", type number}, {"safety_stock", type number}, {"order_up_to", type number}, {"suggested_order_qty", Int64.Type}, {"suggested_order_cost", type number}, {"days_of_cover", type number}, {"status", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
